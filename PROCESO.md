@@ -2,6 +2,15 @@
 
 Canal de YouTube de Naiara (ID UCw6eO2O_hbIeQRH0L0mzEyw). Shorts de curiosidades en español, ~30 s, originales, hechos por Claude.
 
+## Prioridad nº 1: MONETIZAR
+El objetivo del canal es entrar en el Programa de Socios de YouTube. YouTube revisa a mano los canales y rechaza el contenido «inauténtico» (repetitivo o producido en serie). Por eso, en cada vídeo:
+- **Aporta valor educativo real**: explica el porqué, no solo el dato. Cada guion debe enseñar algo concreto y verificable.
+- **Nunca copies la estructura del vídeo anterior**: varía el número de escenas, el orden (gancho-dato-giro / pregunta-pistas-respuesta / mito-realidad), la longitud de las frases y la llamada final.
+- **Gancho en los 2 primeros segundos** (pregunta o afirmación sorprendente) y un giro final que invite a comentar.
+- **Títulos honestos**: atractivos pero sin engañar (el clickbait falso penaliza).
+- Sin material de terceros: ni música, ni imágenes, ni textos copiados.
+- Mira registro.md: si un tema tiene muchas visitas, repite el TEMA con otro ángulo, nunca el mismo vídeo.
+
 ## Pasos
 1. Clona este repo y lee `registro.md` para no repetir temas.
 2. **Elige tema y formato**, rotando para que el canal no sea repetitivo (requisito de monetización de YouTube):
