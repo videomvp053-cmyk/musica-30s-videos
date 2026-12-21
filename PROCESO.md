@@ -12,7 +12,7 @@ El objetivo del canal es entrar en el Programa de Socios de YouTube. YouTube rev
 - Mira registro.md: si un tema tiene muchas visitas, repite el TEMA con otro ángulo, nunca el mismo vídeo.
 
 ## Pasos
-1. Clona este repo y lee `registro.md` para no repetir temas.
+1. Clona este repo y lee `registro.md` para no repetir temas. Si existe la sección «Aprendizajes semanales» (al final), síguela al elegir tema, gancho y título.
 2. **Elige tema y formato**, rotando para que el canal no sea repetitivo (requisito de monetización de YouTube):
    - Temas: música, ciencia, historia, cuerpo humano, animales, idiomas/palabras, espacio, inventos, geografía, comida. No más de 2 vídeos seguidos del mismo tema.
    - Formatos: "¿sabías que…?", dato sorprendente con cifra grande, quiz (pregunta + respuesta al final), comparación A vs B, mito vs realidad.
