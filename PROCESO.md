@@ -18,10 +18,15 @@ El objetivo del canal es entrar en el Programa de Socios de YouTube. YouTube rev
    - Formatos: "¿sabías que…?", dato sorprendente con cifra grande, quiz (pregunta + respuesta al final), comparación A vs B, mito vs realidad.
    - Prohibido: política, religión, salud/medicina, personas reales vivas, sucesos o noticias, nada que no se pueda verificar.
 3. **Verifica cada dato con búsqueda web** (al menos una fuente fiable). Si algo no se puede confirmar, cambia de tema.
-4. Escribe el guion como JSON en `guiones/AAAA-MM-DD-HHMM-slug.json` (ver formato en `herramientas/render.py`): 5-7 escenas, 28-35 s en total, primera escena = gancho fuerte, última = llamada a comentar/seguir. Títulos en MAYÚSCULAS y cortos (máx. ~14 caracteres por línea). Usa `paleta` 0-3 rotando. `tono_hz` solo si el tema es sonido/música.
-5. Renderiza: `python3 herramientas/render.py guiones/X.json videos/X.mp4` (requiere `pip install --break-system-packages cairocffi`). Revisa 3-4 fotogramas con ffmpeg para comprobar que el texto cabe y no hay cuadros vacíos (no uses emojis en el vídeo).
+4. **Diseño propio para cada vídeo.** Escribe un programa nuevo en `guiones/AAAA-MM-DD-HHMM-slug.py` que DIBUJE el tema (el animal, el mapa, el objeto, la comparación a escala, el mecanismo en movimiento…), no solo texto sobre un fondo. `herramientas/render.py` sirve únicamente como referencia técnica (audio, tipografías, envío a ffmpeg): no lo uses para generar el vídeo, porque daría vídeos con la misma plantilla y YouTube no los monetiza.
+   - 1080x1920, 30 fps, H.264 yuv420p, 25-40 s, música original sintetizada y distinta (`pip install --break-system-packages cairocffi`).
+   - Primer fotograma = gancho ya legible. Algo se mueve o cambia cada 2-3 segundos.
+   - Respecto a los 5 últimos vídeos cambia: composición, paleta, ritmo, música, estructura y llamada final. Marca fija: tipografías Anton y DM Sans.
+   - Texto y elementos importantes dentro de x 75-900 e y 180-1500 (la interfaz de Shorts tapa el resto).
+   - Sin destellos rápidos. No dibujes personajes, logotipos ni obras de otros.
+5. Mira como mínimo 6 fotogramas: texto sin cortar, dibujo reconocible, sin huecos vacíos. Compáralos con los del último vídeo de `videos/`: si parecen el mismo, rehazlo.
 6. `git add`, commit y `git push` a `main`.
-7. Sube a YouTube con Zapier (acción YouTube «Upload Video», `youtube_upload_video`):
+7. Sube a YouTube con Zapier (acción YouTube «Upload Video», `youtube_upload_video`), SIEMPRE con connection_id `027c46e5-5d78-8bdb-b030-7e1721bd2b59` (hay otro canal conectado) y comprobando antes con find_channel que es el canal UCw6eO2O_hbIeQRH0L0mzEyw:
    - video: `https://raw.githubusercontent.com/videomvp053-cmyk/musica-30s-videos/main/videos/X.mp4`
    - title: gancho + 1 emoji + `#shorts` y un hashtag del tema (máx. 100 caracteres)
    - description: 2-3 frases con el dato y una pregunta para comentar, + 3 hashtags

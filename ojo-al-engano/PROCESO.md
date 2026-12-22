@@ -21,7 +21,7 @@ Sin destellos ni parpadeos de más de 2 por segundo en zonas grandes, ni franjas
 
 ## Pasos
 1. Clona el repositorio y lee `ojo-al-engano/registro.md` y, si existe, «Aprendizajes semanales» al final de este archivo.
-2. Si en registro.md ya hay un vídeo publicado hoy, para: es solo 1 al día.
+2. Si en registro.md ya hay un vídeo publicado hoy a partir de las 15:00, para: la tarea diaria publica solo 1. (El estreno del 2026-12-22 a las 10:13 no cuenta: ese día también toca vídeo por la tarde.)
 3. Elige la ilusión y verifica nombre y explicación con búsqueda web.
 4. Escribe el programa: 1080x1920, 30 fps, H.264 yuv420p, música original sintetizada (cairocffi + numpy + ffmpeg; `pip install --break-system-packages cairocffi`). Gancho legible en el primer fotograma. Textos y elementos importantes dentro de x 75-900 e y 180-1500, porque la interfaz de Shorts tapa el resto.
 5. Revisa como mínimo 6 fotogramas mirándolos: texto que no se corta, sin restos de dibujo, y que la ilusión se nota. Comprueba por píxeles lo que se afirma igual. Compáralo con los últimos vídeos: si parece el mismo, cámbialo.
@@ -30,5 +30,5 @@ Sin destellos ni parpadeos de más de 2 por segundo en zonas grandes, ni franjas
 8. Sube con `execute_zapier_write_action` (selected_api `YouTubeV4CLIAPI`, action `upload_video`, tool_name `youtube_upload_video`, ese `connection_id`):
    - video: `https://raw.githubusercontent.com/videomvp053-cmyk/musica-30s-videos/main/ojo-al-engano/videos/X.mp4`
    - title: gancho honesto + 1 emoji + `#shorts` (máx. 100 caracteres) · description: 2-3 frases con el porqué, una pregunta y 3 hashtags · tags: 5-8
-   - privacy_status public · made_for_kids false · default_language y default_audio_language es · notify_subscribers true
+   - privacy_status public · made_for_kids false · category_id 27 (Educación) · default_language y default_audio_language es · notify_subscribers true
 9. Añade la fila a registro.md y haz push. Si la subida da error, comprueba antes de reintentar que el vídeo no esté ya en el canal, para no duplicarlo.
