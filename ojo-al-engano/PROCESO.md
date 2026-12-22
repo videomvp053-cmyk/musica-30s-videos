@@ -1,0 +1,34 @@
+# Proceso para cada vídeo — canal «Ojo al Engaño»
+
+Segundo canal de YouTube de Naiara. ID UCZ1qs029uNQ9EXTi1HqkeEg (@ojoalengano). Shorts de ilusiones ópticas y retos visuales en español, 20-35 s, sin voz, originales y dibujados por código.
+
+**Conexión de Zapier de este canal: `0221405f-c771-8376-8321-71ed7d12f079` («YouTube #2»).** La conexión por defecto es la de OTRO canal («En 30 Segundos»). Pasa SIEMPRE `connection_id`.
+
+## Prioridad: monetizar con contenido auténtico
+YouTube no monetiza vídeos que parezcan hechos con plantilla. Por eso:
+- **Escribe un programa nuevo para cada vídeo** en `codigo/AAAA-MM-DD-slug.py`. Los anteriores sirven para aprender la técnica, no para cambiarles el texto.
+- Cambia respecto a los 5 últimos vídeos: ilusión, composición, paleta, ritmo, música y estructura. No siempre cuenta atrás, ni siempre «A o B», ni siempre la misma llamada final.
+- Lo que se mantiene es la marca: tipografías Anton y DM Sans, y el naranja (0.95, 0.27, 0.13) como acento.
+- **Enseña el porqué** en una frase sencilla y correcta. Si la causa se discute, dilo («se cree que…»).
+- **Demuestra el engaño en pantalla** (quitar el fondo, unir las piezas, superponer una regla). Nunca hagas trampa: lo que se dice igual debe ser igual en el código.
+
+## Ideas (no repetir ilusión; ver registro.md)
+Tamaño: Ebbinghaus, Ponzo, Müller-Lyer, Delboeuf, Jastrow, vertical-horizontal. Líneas: Zöllner, Hering, pared de café, Poggendorff. Luz y color: contraste simultáneo de color, White, Munker, bandas de Mach, rejilla de Hermann, Cornsweet. Movimiento: phi, movimiento biológico por puntos, rueda de carro, barrera, efecto estela (Ternus), cicloides. Atención: contar objetos, encontrar el distinto, cambio que no ves, memoria visual. Forma: triángulo de Kanizsa, cubo de Necker, figura y fondo, objetos imposibles.
+Dibuja la versión propia del principio. No copies obras, fotos ni versiones famosas de un autor (p. ej. las serpientes de Kitaoka, el tablero de Adelson o grabados de Escher).
+
+## Seguridad
+Sin destellos ni parpadeos de más de 2 por segundo en zonas grandes, ni franjas de alto contraste a pantalla completa en movimiento. Nada de hipnosis, diagnósticos ni «si ves esto, tienes…». Nada de política, religión, salud, personas reales ni noticias.
+
+## Pasos
+1. Clona el repositorio y lee `ojo-al-engano/registro.md` y, si existe, «Aprendizajes semanales» al final de este archivo.
+2. Si en registro.md ya hay un vídeo publicado hoy, para: es solo 1 al día.
+3. Elige la ilusión y verifica nombre y explicación con búsqueda web.
+4. Escribe el programa: 1080x1920, 30 fps, H.264 yuv420p, música original sintetizada (cairocffi + numpy + ffmpeg; `pip install --break-system-packages cairocffi`). Gancho legible en el primer fotograma. Textos y elementos importantes dentro de x 75-900 e y 180-1500, porque la interfaz de Shorts tapa el resto.
+5. Revisa como mínimo 6 fotogramas mirándolos: texto que no se corta, sin restos de dibujo, y que la ilusión se nota. Comprueba por píxeles lo que se afirma igual. Compáralo con los últimos vídeos: si parece el mismo, cámbialo.
+6. Guarda el vídeo en `ojo-al-engano/videos/AAAA-MM-DD-slug.mp4`, commit y push a main.
+7. Comprueba el canal: `find_channel` con el `connection_id` de arriba debe devolver el ID UCZ1qs029uNQ9EXTi1HqkeEg. Si no, NO subas nada y anota el error.
+8. Sube con `execute_zapier_write_action` (selected_api `YouTubeV4CLIAPI`, action `upload_video`, tool_name `youtube_upload_video`, ese `connection_id`):
+   - video: `https://raw.githubusercontent.com/videomvp053-cmyk/musica-30s-videos/main/ojo-al-engano/videos/X.mp4`
+   - title: gancho honesto + 1 emoji + `#shorts` (máx. 100 caracteres) · description: 2-3 frases con el porqué, una pregunta y 3 hashtags · tags: 5-8
+   - privacy_status public · made_for_kids false · default_language y default_audio_language es · notify_subscribers true
+9. Añade la fila a registro.md y haz push. Si la subida da error, comprueba antes de reintentar que el vídeo no esté ya en el canal, para no duplicarlo.
