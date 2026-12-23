@@ -2,13 +2,13 @@
 
 | Vídeo (archivo) | ID YouTube | Instagram | TikTok |
 |---|---|---|---|
-| videos/2026-12-21-la-440.mp4 | YKVMUuOGYd8 | publicado (Buffer, id 18007493360796707) | pendiente |
-| videos/2026-12-22-avestruz-cabeza.mp4 | ygvFSlirytM | publicado (Buffer, id 18134616665481984) | pendiente |
-| videos/2026-12-22-venus-dia-ano.mp4 | TAAeqJs0YW8 | publicado (Buffer, id 18624375268066214) | pendiente |
-| videos/2026-12-23-zanahorias-colores.mp4 | 8npRlW-oDrA | publicado (Buffer, id 18101997863695255) | pendiente |
-| ojo-al-engano/videos/2026-12-22-mas-oscuro.mp4 | B6rdrnugW_8 | https://www.instagram.com/reel/DhSydUkIu7N/ | pendiente |
-| ojo-al-engano/videos/2026-12-22-rueda-fantasma.mp4 | gPkZQ5bVLYg | https://www.instagram.com/reel/DhSyf14On-d/ | pendiente |
-| ojo-al-engano/videos/2026-12-23-pared-torcida.mp4 | 8dFZ38HtScc | https://www.instagram.com/reel/DhTQ1sbNxic/ | pendiente |
+| videos/2026-12-21-la-440.mp4 | YKVMUuOGYd8 | publicado (Buffer, id 18007493360796707) | https://tiktok.com/@en30segundos___/video/7722570146769947943 |
+| videos/2026-12-22-avestruz-cabeza.mp4 | ygvFSlirytM | publicado (Buffer, id 18134616665481984) | https://tiktok.com/@en30segundos___/video/7722571344218475815 |
+| videos/2026-12-22-venus-dia-ano.mp4 | TAAeqJs0YW8 | publicado (Buffer, id 18624375268066214) | https://tiktok.com/@en30segundos___/video/7722571554973912353 |
+| videos/2026-12-23-zanahorias-colores.mp4 | 8npRlW-oDrA | publicado (Buffer, id 18101997863695255) | https://tiktok.com/@en30segundos___/video/7722571683873295649 |
+| ojo-al-engano/videos/2026-12-22-mas-oscuro.mp4 | B6rdrnugW_8 | https://www.instagram.com/reel/DhSydUkIu7N/ | https://tiktok.com/@ojoalengano/video/7722570036694699303 |
+| ojo-al-engano/videos/2026-12-22-rueda-fantasma.mp4 | gPkZQ5bVLYg | https://www.instagram.com/reel/DhSyf14On-d/ | https://tiktok.com/@ojoalengano/video/7722571268167339297 |
+| ojo-al-engano/videos/2026-12-23-pared-torcida.mp4 | 8dFZ38HtScc | https://www.instagram.com/reel/DhTQ1sbNxic/ | https://tiktok.com/@ojoalengano/video/7722571451965902119 |
 
 ## Historias
 | Fecha | Cuenta | Vídeo que promociona |
