@@ -7,7 +7,7 @@ Solo se publica donde pone **activa: sí**. Si pone «no», sáltatela sin avisa
 
 | Canal | Red | Usuario | Vía en Zapier | connection_id | Cuenta o channelId | activa |
 |---|---|---|---|---|---|---|
-| En 30 Segundos | Instagram | pendiente | Instagram for Business, por pasos (ver abajo) | pendiente | pendiente | no |
+| En 30 Segundos | Instagram | en30segundos__ | Buffer (ver abajo) | 02943c85-c898-8089-b086-7230f4060d8b | 6b2bd73701be4a856cc875f5 | **sí** |
 | En 30 Segundos | TikTok | pendiente | Buffer, update (Add to Buffer) | pendiente | pendiente | no |
 | Ojo al Engaño | Instagram | ojoalengano | Instagram for Business, por pasos (ver abajo) | 02bdc86a-0ef9-8183-85df-c346d5df49ea | 17841473416836616 | **sí** |
 | Ojo al Engaño | TikTok | pendiente | Buffer, update (Add to Buffer) | pendiente | pendiente | no |
@@ -28,3 +28,20 @@ NO uses la acción publish_video: Instagram tarda unos 2-6 minutos en procesar y
 4. Cada 60 segundos, GET `https://graph.facebook.com/v21.0/ID_SUBIDA` con fields `status_code,status`, hasta `FINISHED` (máximo 15 minutos). Con `ERROR` o si se agota el tiempo, anótalo y no publiques.
 5. POST `https://graph.facebook.com/v21.0/CUENTA/media_publish` con creation_id = ID_SUBIDA. UNA sola vez. Si la respuesta es dudosa, repite el paso 2 antes de volver a intentarlo.
 6. Repite el paso 2, copia el permalink en redes/registro-redes.md y haz push.
+
+## Buffer: Instagram de En 30 Segundos (y TikTok cuando se conecte)
+Acción con execute_zapier_write_action: selected_api `BufferCLIAPI`, action `update`, tool_name `buffer_add_to_queue`, connection_id de la tabla. params: organizationId `6b2bd569b83a6dc94bcc86b6`, channelId de la tabla, method `share_now`, dynamic_properties con `video` (enlace raw), `text`, `ig_post_type` `reels`, `ig_share_to_feed` true y `scheduling_type` `direct`. Para TikTok, consulta antes los campos con inspect_zapier_actions.
+- UNA sola llamada por publicación. Que la respuesta diga «sent» no significa que haya salido.
+- Comprueba a los 3-5 minutos con execute_zapier_read_action, action `sent` (organizationId y channelId): el elemento debe tener `sent_at` y `service_update_id`. Si no, mira la acción `queue` antes de repetir nada.
+
+## Historia de Instagram (obligatoria con cada vídeo nuevo)
+Naiara pidió (23 dic 2026) una historia que promocione cada vídeo, en la cuenta de su canal.
+1. Cuando el Reel esté publicado, crea el avance: `python3 herramientas/historia.py VIDEO historias/AAAA-MM-DD-slug.mp4 --color HEX --arriba "GANCHO CORTO"`. Color: el acento del vídeo. El texto de arriba cambia cada vez (una pregunta de 2-4 palabras en mayúsculas), no siempre «NUEVO VÍDEO». Ajusta --inicio y --dur (7-12 s) para que NO se vea la respuesta.
+2. Mira 2 fotogramas: texto entero y sin desvelar el final. Haz push.
+3. Publícala con el enlace raw:
+   - En 30 Segundos: Buffer, igual que arriba, con `ig_post_type` `story`.
+   - Ojo al Engaño: por pasos, con media_type `STORIES` y video_url, sin caption ni share_to_feed. Las historias no salen en CUENTA/media: compruébalas en `CUENTA/stories`.
+4. Anótala en redes/registro-redes.md.
+
+## Orden
+YouTube → Reel de Instagram → TikTok (si está activo) → historia. Todo en la misma ejecución.
