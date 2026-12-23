@@ -8,9 +8,9 @@ Solo se publica donde pone **activa: sí**. Si pone «no», sáltatela sin avisa
 | Canal | Red | Usuario | Vía en Zapier | connection_id | Cuenta o channelId | activa |
 |---|---|---|---|---|---|---|
 | En 30 Segundos | Instagram | en30segundos__ | Buffer (ver abajo) | 02943c85-c898-8089-b086-7230f4060d8b | 6b2bd73701be4a856cc875f5 | **sí** |
-| En 30 Segundos | TikTok | pendiente | Buffer, update (Add to Buffer) | pendiente | pendiente | no |
+| En 30 Segundos | TikTok | en30segundos___ (tres guiones bajos) | Buffer (ver abajo) | 02943c85-c898-8089-b086-7230f4060d8b | 6b2c13d901be4a856cccdcd7 | **sí** |
 | Ojo al Engaño | Instagram | ojoalengano | Instagram for Business, por pasos (ver abajo) | 02bdc86a-0ef9-8183-85df-c346d5df49ea | 17841473416836616 | **sí** |
-| Ojo al Engaño | TikTok | pendiente | Buffer, update (Add to Buffer) | pendiente | pendiente | no |
+| Ojo al Engaño | TikTok | ojoalengano | Buffer (ver abajo) | 02943c85-c898-8089-b086-7230f4060d8b | 6b2c129101be4a856cccc0b3 | **sí** |
 
 ## Pasos
 1. Usa el mismo archivo mp4 (enlace raw.githubusercontent.com en main). No lo descargues de YouTube.
@@ -29,8 +29,8 @@ NO uses la acción publish_video: Instagram tarda unos 2-6 minutos en procesar y
 5. POST `https://graph.facebook.com/v21.0/CUENTA/media_publish` con creation_id = ID_SUBIDA. UNA sola vez. Si la respuesta es dudosa, repite el paso 2 antes de volver a intentarlo.
 6. Repite el paso 2, copia el permalink en redes/registro-redes.md y haz push.
 
-## Buffer: Instagram de En 30 Segundos (y TikTok cuando se conecte)
-Acción con execute_zapier_write_action: selected_api `BufferCLIAPI`, action `update`, tool_name `buffer_add_to_queue`, connection_id de la tabla. params: organizationId `6b2bd569b83a6dc94bcc86b6`, channelId de la tabla, method `share_now`, dynamic_properties con `video` (enlace raw), `text`, `ig_post_type` `reels`, `ig_share_to_feed` true y `scheduling_type` `direct`. Para TikTok, consulta antes los campos con inspect_zapier_actions.
+## Buffer: Instagram de En 30 Segundos y los dos TikTok
+Acción con execute_zapier_write_action: selected_api `BufferCLIAPI`, action `update`, tool_name `buffer_add_to_queue`, connection_id de la tabla. params: organizationId `6b2bd569b83a6dc94bcc86b6`, channelId de la tabla, method `share_now`, dynamic_properties con `video` (enlace raw), `text`, `ig_post_type` `reels`, `ig_share_to_feed` true y `scheduling_type` `direct`. Para TikTok (comprobado el 2026-12-23), dynamic_properties solo lleva `attachment` `video`, `video`, `text` y `scheduling_type` `direct`; el enlace sale en `service_link` de la acción `sent`.
 - UNA sola llamada por publicación. Que la respuesta diga «sent» no significa que haya salido.
 - Comprueba a los 3-5 minutos con execute_zapier_read_action, action `sent` (organizationId y channelId): el elemento debe tener `sent_at` y `service_update_id`. Si no, mira la acción `queue` antes de repetir nada.
 
