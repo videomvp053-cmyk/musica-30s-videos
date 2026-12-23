@@ -39,7 +39,7 @@ Naiara pidió (23 dic 2026) una historia que promocione cada vídeo, en la cuent
 1. Cuando el Reel esté publicado, crea el avance: `python3 herramientas/historia.py VIDEO historias/AAAA-MM-DD-slug.mp4 --color HEX --arriba "GANCHO CORTO"`. Color: el acento del vídeo. El texto de arriba cambia cada vez (una pregunta de 2-4 palabras en mayúsculas), no siempre «NUEVO VÍDEO». Ajusta --inicio y --dur (7-12 s) para que NO se vea la respuesta.
 2. Mira 2 fotogramas: texto entero y sin desvelar el final. Haz push.
 3. Publícala con el enlace raw:
-   - En 30 Segundos: Buffer, igual que arriba, con `ig_post_type` `story`.
+   - En 30 Segundos: Buffer, igual que arriba, con dynamic_properties `ig_post_type` `story`, `attachment` `video`, `video` y `scheduling_type` `direct` (sin texto).
    - Ojo al Engaño: por pasos, con media_type `STORIES` y video_url, sin caption ni share_to_feed. Las historias no salen en CUENTA/media: compruébalas en `CUENTA/stories`.
 4. Anótala en redes/registro-redes.md.
 
