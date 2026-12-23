@@ -33,3 +33,4 @@ El objetivo del canal es entrar en el Programa de Socios de YouTube. YouTube rev
    - tags: 5-8 etiquetas · privacy_status: **public** · made_for_kids: false · default_language y default_audio_language: es · notify_subscribers: true
 8. Añade una fila a `registro.md` (fecha, hora, tema, formato, título, ID) y haz push.
 9. Si algo falla (render, push o subida), no publiques a medias: informa del error.
+10. Cuando el vídeo ya esté en YouTube y en registro.md, sigue `redes/PROCESO-REDES.md` (carpeta en la raíz del repositorio) para publicar el mismo vídeo en las cuentas de TikTok e Instagram de ESTE canal que estén activas. Las no activas se saltan. En `redes/registro-redes.md` añade una fila por vídeo nuevo, con «pendiente» en las redes no activas.

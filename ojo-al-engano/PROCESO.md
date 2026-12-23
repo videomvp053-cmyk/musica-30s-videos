@@ -32,3 +32,4 @@ Sin destellos ni parpadeos de más de 2 por segundo en zonas grandes, ni franjas
    - title: gancho honesto + 1 emoji + `#shorts` (máx. 100 caracteres) · description: 2-3 frases con el porqué, una pregunta y 3 hashtags · tags: 5-8
    - privacy_status public · made_for_kids false · category_id 27 (Educación) · default_language y default_audio_language es · notify_subscribers true
 9. Añade la fila a registro.md y haz push. Si la subida da error, comprueba antes de reintentar que el vídeo no esté ya en el canal, para no duplicarlo.
+10. Cuando el vídeo ya esté en YouTube y en registro.md, sigue `redes/PROCESO-REDES.md` (carpeta en la raíz del repositorio) para publicar el mismo vídeo en las cuentas de TikTok e Instagram de ESTE canal que estén activas. Las no activas se saltan. En `redes/registro-redes.md` añade una fila por vídeo nuevo, con «pendiente» en las redes no activas.
