@@ -8,3 +8,5 @@
 | 2026-12-23 | 13:37 | comida | ¿sabías que…? (evolución por generaciones + mito final) | ¿Sabías que las zanahorias no siempre fueron naranjas? | 8npRlW-oDrA |
 | 2026-12-23 | 20:38 | geografía | comparación A vs B (mapa de Mercator + giro final) | ¿Qué es más grande: Groenlandia o África? | l2DuWsi9cJM |
 | 2026-12-24 | 13:38 | ciencia | dato sorprendente con cifra grande (termómetro + onda de choque + truco de contar) | Un rayo calienta el aire a 28.000 °C | ZRR0bwvmmhs |
+
+**Error 2026-12-24 20:55 (ejecución de las 20:33):** el vídeo `videos/2026-12-24-palabras-arabe.mp4` (idiomas/palabras · quiz de opción múltiple · «¿De qué idioma vienen ALMOHADA, AZÚCAR y ACEITE? 🧩 #shorts #idiomas») está renderizado, revisado y en main, pero NO se ha publicado: la acción de Zapier «YouTube Upload Video» (connection_id 027c46e5-…, canal UCw6eO2O_hbIeQRH0L0mzEyw verificado) devolvió 3 veces «429 Too Many Requests» (20:47, 20:49 y 20:54). Comprobado en la lista de subidas del canal que no se subió ninguna copia. Tampoco se ha publicado en Instagram ni TikTok. La próxima ejecución puede subir este mismo vídeo (antes, comprobar que no está ya en el canal) o hacer uno nuevo.
