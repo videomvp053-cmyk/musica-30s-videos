@@ -11,6 +11,7 @@
 | ojo-al-engano/videos/2026-12-22-mas-oscuro.mp4 | B6rdrnugW_8 | https://www.instagram.com/reel/DhSydUkIu7N/ | https://tiktok.com/@ojoalengano/video/7722570036694699303 |
 | ojo-al-engano/videos/2026-12-22-rueda-fantasma.mp4 | gPkZQ5bVLYg | https://www.instagram.com/reel/DhSyf14On-d/ | https://tiktok.com/@ojoalengano/video/7722571268167339297 |
 | ojo-al-engano/videos/2026-12-23-pared-torcida.mp4 | 8dFZ38HtScc | https://www.instagram.com/reel/DhTQ1sbNxic/ | https://tiktok.com/@ojoalengano/video/7722571451965902119 |
+| ojo-al-engano/videos/2026-12-24-jerseis-munker.mp4 | yh3HEjSOmno | https://www.instagram.com/reel/DhV1qxnTsiL/ | https://tiktok.com/@ojoalengano/video/7722938453108804903 |
 
 ## Historias
 | Fecha | Cuenta | Vídeo que promociona |
@@ -20,3 +21,4 @@
 | 2026-12-23 | ojoalengano | pared-torcida |
 | 2026-12-23 | en30segundos__ | groenlandia-africa |
 | 2026-12-24 | en30segundos__ | rayo-temperatura |
+| 2026-12-24 | ojoalengano | jerseis-munker |
