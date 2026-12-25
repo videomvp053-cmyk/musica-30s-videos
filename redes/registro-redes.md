@@ -13,6 +13,7 @@
 | ojo-al-engano/videos/2026-12-22-rueda-fantasma.mp4 | gPkZQ5bVLYg | https://www.instagram.com/reel/DhSyf14On-d/ | https://tiktok.com/@ojoalengano/video/7722571268167339297 |
 | ojo-al-engano/videos/2026-12-23-pared-torcida.mp4 | 8dFZ38HtScc | https://www.instagram.com/reel/DhTQ1sbNxic/ | https://tiktok.com/@ojoalengano/video/7722571451965902119 |
 | ojo-al-engano/videos/2026-12-24-jerseis-munker.mp4 | yh3HEjSOmno | https://www.instagram.com/reel/DhV1qxnTsiL/ | https://tiktok.com/@ojoalengano/video/7722938453108804903 |
+| ojo-al-engano/videos/2026-12-25-roscon-jastrow.mp4 | kboly0eFCfI | https://www.instagram.com/reel/DhYaoKhvKWM/ | https://tiktok.com/@ojoalengano/video/7723309920178785575 |
 
 ## Historias
 | Fecha | Cuenta | Vídeo que promociona |
@@ -24,3 +25,4 @@
 | 2026-12-24 | en30segundos__ | rayo-temperatura |
 | 2026-12-24 | ojoalengano | jerseis-munker |
 | 2026-12-25 | en30segundos__ | vikingos-cuernos |
+| 2026-12-25 | ojoalengano | roscon-jastrow |
