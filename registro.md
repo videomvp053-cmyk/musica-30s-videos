@@ -9,6 +9,7 @@
 | 2026-12-23 | 20:38 | geografía | comparación A vs B (mapa de Mercator + giro final) | ¿Qué es más grande: Groenlandia o África? | l2DuWsi9cJM |
 | 2026-12-24 | 13:38 | ciencia | dato sorprendente con cifra grande (termómetro + onda de choque + truco de contar) | Un rayo calienta el aire a 28.000 °C | ZRR0bwvmmhs |
 | 2026-12-25 | 13:38 | historia | mito vs realidad (casco que pierde los cuernos + ópera de 1876 + línea del tiempo) | ¿Los vikingos llevaban cascos con cuernos? | ybQ5AIi94g8 |
+| 2026-12-26 | 13:37 | cuerpo humano | pregunta + experimento (mano y pluma, cerebelo que predice, cosquillómetro, brazo robótico con retraso 0-200 ms) | ¿Por qué no puedes hacerte cosquillas a ti mismo? | 2ra7f8DmXRM |
 
 **Error 2026-12-24 20:55 (ejecución de las 20:33):** el vídeo `videos/2026-12-24-palabras-arabe.mp4` (idiomas/palabras · quiz de opción múltiple · «¿De qué idioma vienen ALMOHADA, AZÚCAR y ACEITE? 🧩 #shorts #idiomas») está renderizado, revisado y en main, pero NO se ha publicado: la acción de Zapier «YouTube Upload Video» (connection_id 027c46e5-…, canal UCw6eO2O_hbIeQRH0L0mzEyw verificado) devolvió 3 veces «429 Too Many Requests» (20:47, 20:49 y 20:54). Comprobado en la lista de subidas del canal que no se subió ninguna copia. Tampoco se ha publicado en Instagram ni TikTok. La próxima ejecución puede subir este mismo vídeo (antes, comprobar que no está ya en el canal) o hacer uno nuevo.
 
