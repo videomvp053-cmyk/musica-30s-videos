@@ -10,6 +10,7 @@
 | videos/2026-12-24-rayo-temperatura.mp4 | ZRR0bwvmmhs | publicado (Buffer, id 18110380031200107) | https://tiktok.com/@en30segundos___/video/7722849667926478113 |
 | videos/2026-12-25-vikingos-cuernos.mp4 | ybQ5AIi94g8 | publicado (Buffer, id 18225505012345982) | https://tiktok.com/@en30segundos___/video/7723220656879406369 |
 | videos/2026-12-26-cosquillas-cerebro.mp4 | 2ra7f8DmXRM | publicado (Buffer, id 17878161855642625) | https://tiktok.com/@en30segundos___/video/7723591708792999201 |
+| videos/2026-12-27-lengua-camaleon.mp4 | ipPlEEEk7Vc | publicado (Buffer, id 18115013300216285) | https://tiktok.com/@en30segundos___/video/7723963333035969831 |
 | ojo-al-engano/videos/2026-12-22-mas-oscuro.mp4 | B6rdrnugW_8 | https://www.instagram.com/reel/DhSydUkIu7N/ | https://tiktok.com/@ojoalengano/video/7722570036694699303 |
 | ojo-al-engano/videos/2026-12-22-rueda-fantasma.mp4 | gPkZQ5bVLYg | https://www.instagram.com/reel/DhSyf14On-d/ | https://tiktok.com/@ojoalengano/video/7722571268167339297 |
 | ojo-al-engano/videos/2026-12-23-pared-torcida.mp4 | 8dFZ38HtScc | https://www.instagram.com/reel/DhTQ1sbNxic/ | https://tiktok.com/@ojoalengano/video/7722571451965902119 |
@@ -28,3 +29,4 @@
 | 2026-12-25 | en30segundos__ | vikingos-cuernos |
 | 2026-12-25 | ojoalengano | roscon-jastrow |
 | 2026-12-26 | en30segundos__ | cosquillas-cerebro |
+| 2026-12-27 | en30segundos__ | lengua-camaleon |
