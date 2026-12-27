@@ -34,3 +34,24 @@ El objetivo del canal es entrar en el Programa de Socios de YouTube. YouTube rev
 8. Añade una fila a `registro.md` (fecha, hora, tema, formato, título, ID) y haz push.
 9. Si algo falla (render, push o subida), no publiques a medias: informa del error.
 10. Cuando el vídeo ya esté en YouTube y en registro.md, sigue `redes/PROCESO-REDES.md` (carpeta en la raíz del repositorio) para publicar el mismo vídeo en las cuentas de TikTok e Instagram de ESTE canal que estén activas. Las no activas se saltan. En `redes/registro-redes.md` añade una fila por vídeo nuevo, con «pendiente» en las redes no activas.
+
+## Nicho: qué atrae ahora
+(Revisión 27 dic 2026 · búsqueda en YouTube de Shorts en español de los últimos 21 días ordenada por vistas, con la API de YouTube Data.)
+- Qué atrae: los «¿Por qué…?» que explican un mecanismo por dentro y contradicen lo que crees: «El mosquito no te clava una aguja: te clava seis» (Mind Spark, 3,5 M), «¿Por qué los coches de carreras llevan ruedas lisas?» (Abrelo y mira, 4,5 M), «¿Por qué casi nunca hay fuegos artificiales azules?» (Tío Astuto, 1,6 M), «Qué animal actual podría derrotar a un dinosaurio» (Margen Cero, 1,4 M). Patrón: afirmación sorprendente en el título y el objeto dibujado por dentro, paso a paso.
+- Nuestros datos coinciden: lo que mejor va son las preguntas con dos opciones (Venus día/año, Groenlandia/África).
+- Probar esta semana (ideas y diseño propios): 1) animales «por dentro», con el mecanismo animado (lengua del camaleón, ojo del búho que no gira); 2) «¿por qué tiene esta forma?» de objetos cotidianos (ventanas redondas de los aviones, hexágonos de las colmenas); 3) un «¿quién ganaría / qué es más…?» de escala entre animales o planetas, respondido con datos.
+- Descartar por ahora: mitos de historia que necesitan contexto (vikingos: 413 vistas a las 45 h) y «¿sabías que…?» lineales sin pregunta (zanahorias: 797).
+- Nicho actual (curiosidades) sin cambios: solo hay 1 semana de datos.
+- Fuentes: API de YouTube Data (vídeos AfYbZDkgdDE, JdeOLh5t65k, zxh4OuDChZI, 8ZLxxvCMGlI, 0MD-C4aVInY); Metricool, «Tendencias de YouTube en 2026» (metricool.com/es/tendencias-youtube/).
+
+## Aprendizajes semanales
+(Semana 21-27 dic 2026: 8 vídeos, 7.952 vistas, 8 suscriptores.)
+- Todos los vídeos se quedan entre ~800 y ~1.250 vistas: el feed los prueba y no los empuja más. Hay que mejorar retención e interacción (1,1 likes y 0,03 comentarios por cada 100 vistas, muy bajo).
+- Mejores: quiz de Venus (1.253 vistas, 1,7 likes/100, 1 comentario) y Groenlandia vs África (1.251, 1 comentario). Peores: vikingos (413 a las 45 h) y zanahorias (797). Cosquillas va a buen ritmo (854 en 21 h), pero solo tiene 0,2 likes/100.
+- Potenciar, con ángulos nuevos: preguntas que el espectador puede contestar (A o B, cuál es más…): espacio a escala, mapas que comparan otros países u océanos, animales con un mecanismo sorprendente.
+- Evitar: datos planos sin pregunta y temas que necesitan mucha explicación antes del giro.
+- Títulos: pregunta cerrada con dos opciones o afirmación con cifra, de menos de 60 caracteres antes de los hashtags.
+- Retención: gancho de 1,5 s o menos que prometa una respuesta; pausa de 1-2 s con «¿tú qué dices?» antes de revelar; respuesta al final para que el vídeo enganche con el principio (bucle); 25-35 s.
+- Comentarios: termina pidiendo una respuesta de una palabra (como «escribe DÍA o AÑO», que es lo único que ha traído comentarios).
+- Variedad: cada vídeo tiene tema, formato y diseño distintos de los últimos 5. Nunca repitas un vídeo: repite solo el tipo de pregunta, con otro tema.
+- Aviso: desde el 24 dic la subida de las 20:3x falla (429 o throttled). Hay 3 vídeos hechos sin publicar (ver los errores en registro.md).
