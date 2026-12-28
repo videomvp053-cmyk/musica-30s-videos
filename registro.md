@@ -12,6 +12,7 @@
 | 2026-12-26 | 13:37 | cuerpo humano | pregunta + experimento (mano y pluma, cerebelo que predice, cosquillómetro, brazo robótico con retraso 0-200 ms) | ¿Por qué no puedes hacerte cosquillas a ti mismo? | 2ra7f8DmXRM |
 | 2026-12-27 | 13:40 | animales | comparación A vs B (carrera coche/lengua con semáforo + catapulta por dentro + regla 2,5 cuerpos + punta pegajosa) | ¿Qué acelera más: un deportivo o una lengua? | ipPlEEEk7Vc |
 | 2026-12-28 | 13:33 | idiomas/palabras | quiz de opción múltiple (árabe/latín/griego + artículo al- disfrazado + trampa ALTO) | ¿De qué idioma vienen ALMOHADA, AZÚCAR y ACEITE? | chZTSIQ-hmE |
+| 2026-12-28 | 20:33 | geografía | quiz CABEN / NO CABEN (cubeta-océano a escala + relleno de continentes + giro: cabe otra Antártida) | ¿Caben todos los continentes dentro del Pacífico? | K-M6PtZg-rY |
 
 **Error 2026-12-24 20:55 (ejecución de las 20:33):** el vídeo `videos/2026-12-24-palabras-arabe.mp4` (idiomas/palabras · quiz de opción múltiple · «¿De qué idioma vienen ALMOHADA, AZÚCAR y ACEITE? 🧩 #shorts #idiomas») está renderizado, revisado y en main, pero NO se ha publicado: la acción de Zapier «YouTube Upload Video» (connection_id 027c46e5-…, canal UCw6eO2O_hbIeQRH0L0mzEyw verificado) devolvió 3 veces «429 Too Many Requests» (20:47, 20:49 y 20:54). Comprobado en la lista de subidas del canal que no se subió ninguna copia. Tampoco se ha publicado en Instagram ni TikTok. La próxima ejecución puede subir este mismo vídeo (antes, comprobar que no está ya en el canal) o hacer uno nuevo.
 
