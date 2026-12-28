@@ -62,4 +62,4 @@ Título, descripción, etiquetas, formato y aspecto: en ojo-al-engano/registro.m
 - Etiquetas: ilusión óptica, ilusiones ópticas, reto visual, ilusión de los pasos, movimiento aparente, contraste, percepción visual, engaño visual
 - Registro (ilusión · formato y aspecto): ilusión de los pasos (dos zapatos a la misma velocidad que parecen caminar) · pregunta «¿caminan o patinan?» mirando un punto + rayas que se borran con regla en punteras y talones + dos congelados con el porqué + camión que barre la escena + oruga que parece estirarse, con calibre; paso de cebra visto desde arriba, placa de calle azul, zapatos amarillo y azul marino, coches parados; funk de clavinet a 108 con pisadas alternas que desaparecen sin rayas; final que enlaza con el inicio
 - Historia de Instagram: color FFE629, texto «¿CAMINAN O PATINAN?», inicio 0, dur 6,5 (después se ve la respuesta)
-- Fuentes: Anstis 2004 (doi 10.1068/p3211) y Howe et al. 2006 (PMC2637218), que propone otra explicación
+- Fuentes: Anstis 2001 (doi 10.1068/p3211) y Howe et al. 2006 (PMC2637218), que propone otra explicación
