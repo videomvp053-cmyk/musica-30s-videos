@@ -6,7 +6,7 @@ Estados: pendiente → subido (privado, programado) → publicado. Quita las ent
 |---|---|---|---|---|
 | 2026-12-28 13:33 | En 30 Segundos | videos/2026-12-24-palabras-arabe.mp4 | publicado | chZTSIQ-hmE |
 | 2026-12-28 19:17 | Ojo al Engaño | ojo-al-engano/videos/2026-12-27-globo-postimagen.mp4 | subido | aj1daM3xpZY |
-| 2026-12-28 20:33 | En 30 Segundos | videos/2026-12-27-pacifico-continentes.mp4 | pendiente | |
+| 2026-12-28 20:33 | En 30 Segundos | videos/2026-12-27-pacifico-continentes.mp4 | subido | K-M6PtZg-rY |
 | 2026-12-29 13:33 | En 30 Segundos | videos/2026-12-25-velcro-bardana.mp4 | pendiente | |
 | 2026-12-29 19:17 | Ojo al Engaño | ojo-al-engano/videos/2026-12-26-teleferico-poggendorff.mp4 | pendiente | |
 | 2026-12-29 20:33 | En 30 Segundos | videos/2026-12-26-trastes-guitarra.mp4 | pendiente | |
@@ -17,6 +17,7 @@ Estados: pendiente → subido (privado, programado) → publicado. Quita las ent
 - 2026-12-28 09:39 · palabras-arabe (tarea de la mañana, 1.ª ejecución) · NO funcionó: «throttled without retry» · sin vídeo creado que comprobar, publishAt sin probar. Se para aquí: globo-postimagen y pacifico-continentes no se han intentado. Van 2 de 4 intentos hoy.
 - 2026-12-28 12:39 · palabras-arabe (tarea de la mañana, 2.ª ejecución) · SÍ funcionó: ID chZTSIQ-hmE, privado · publishAt quedó puesto: 13:33 (12:33Z). Van 3 de 4 intentos hoy.
 - 2026-12-28 12:39 · globo-postimagen (tarea de la mañana, 2.ª ejecución) · SÍ funcionó: ID aj1daM3xpZY, privado · publishAt quedó puesto: 19:17 (18:17Z). Van 4 de 5 intentos hoy. Queda 1, reservado para pacifico-continentes en la pasada de las 14:38 (hueco de hoy a las 20:33).
+- 2026-12-28 14:39 · pacifico-continentes (tarea de la mañana, pasada de las 14:38) · SÍ funcionó: ID K-M6PtZg-rY, privado · publishAt quedó puesto: 20:33 (19:33Z). Van 5 de 5 intentos hoy: no quedan más.
 
 ## Textos
 
