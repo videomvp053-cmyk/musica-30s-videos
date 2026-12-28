@@ -4,7 +4,7 @@ Estados: pendiente → subido (privado, programado) → publicado. Quita las ent
 
 | Hueco | Canal | Archivo | Estado | ID YouTube |
 |---|---|---|---|---|
-| 2026-12-28 13:33 | En 30 Segundos | videos/2026-12-24-palabras-arabe.mp4 | subido | chZTSIQ-hmE |
+| 2026-12-28 13:33 | En 30 Segundos | videos/2026-12-24-palabras-arabe.mp4 | publicado | chZTSIQ-hmE |
 | 2026-12-28 19:17 | Ojo al Engaño | ojo-al-engano/videos/2026-12-27-globo-postimagen.mp4 | subido | aj1daM3xpZY |
 | 2026-12-28 20:33 | En 30 Segundos | videos/2026-12-27-pacifico-continentes.mp4 | pendiente | |
 | 2026-12-29 13:33 | En 30 Segundos | videos/2026-12-25-velcro-bardana.mp4 | pendiente | |
