@@ -10,6 +10,7 @@ Estados: pendiente → subido (privado, programado) → publicado. Quita las ent
 | 2026-12-29 13:33 | En 30 Segundos | videos/2026-12-25-velcro-bardana.mp4 | pendiente | |
 | 2026-12-29 19:17 | Ojo al Engaño | ojo-al-engano/videos/2026-12-26-teleferico-poggendorff.mp4 | pendiente | |
 | 2026-12-29 20:33 | En 30 Segundos | videos/2026-12-26-trastes-guitarra.mp4 | pendiente | |
+| 2026-12-30 13:33 | En 30 Segundos | videos/2026-12-28-hexagonos-abejas.mp4 | pendiente | |
 
 ## Intentos de subida (los dos canales)
 - 2026-12-28 01:05 · globo-postimagen · «throttled without retry»
@@ -42,6 +43,12 @@ Estados: pendiente → subido (privado, programado) → publicado. Quita las ent
 - Descripción: Cada traste recorta alrededor del 5,6 % de la cuerda que queda. Como cada vez queda menos cuerda, cada recorte mide menos. Por eso el traste 12 cae justo en la mitad y suena una octava más agudo. / ¿Qué instrumento con trastes tocas o te gustaría aprender? / #guitarra #musica #curiosidades
 - Etiquetas: guitarra, trastes, música, física del sonido, luthier, octava, curiosidades
 - Registro: música · pregunta + mecanismo + giro
+
+### 2026-12-28-hexagonos-abejas
+- Título: ¿Por qué las abejas hacen hexágonos y no círculos? 🐝 #shorts #animales
+- Descripción: Con círculos quedarían huecos (≈9 % del espacio), y solo el triángulo, el cuadrado y el hexágono encajan sin dejarlos. Con la misma superficie, el hexágono es el que necesita menos pared, y eso importa: fabricar 1 kg de cera les cuesta unos 7 kg de miel. Se sospechaba desde el año 36 a. C. y no se demostró hasta 1999. / ¿Qué habías dicho: TRIÁNGULO, CUADRADO o HEXÁGONO? / #abejas #geometria #curiosidades
+- Etiquetas: abejas, panal, hexágono, geometría, teorema del panal, cera de abeja, animales, curiosidades
+- Registro: animales/geometría · «¿por qué tiene esta forma?»: círculos con huecos + teselas (pentágono falla) + pausa-quiz A/B/C + barras de perímetro + miel→cera + giro histórico · programa guiones/2026-12-28-1340-hexagonos-abejas.py
 
 ### 2026-12-27-globo-postimagen y 2026-12-26-teleferico-poggendorff
 Título, descripción, etiquetas, formato y aspecto: en ojo-al-engano/registro.md, en las notas de error del 27 y del 26 dic.
