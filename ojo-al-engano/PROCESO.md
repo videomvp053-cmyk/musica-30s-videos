@@ -20,6 +20,8 @@ Dibuja la versión propia del principio. No copies obras, fotos ni versiones fam
 Sin destellos ni parpadeos de más de 2 por segundo en zonas grandes, ni franjas de alto contraste a pantalla completa en movimiento. Nada de hipnosis, diagnósticos ni «si ves esto, tienes…». Nada de política, religión, salud, personas reales ni noticias.
 
 ## Pasos
+> **SUBIDA (desde el 28 dic 2026): sigue `SUBIDA.md`, en la raíz. Los vídeos nuevos van a `cola.md` y se suben por la mañana. Eso sustituye a los pasos 2 (parar si ya hay vídeo hoy), de subida, registro y redes de este archivo; los datos de conexión, título, descripción y etiquetas siguen valiendo.**
+
 1. Clona el repositorio y lee `ojo-al-engano/registro.md` y, si existe, «Aprendizajes semanales» al final de este archivo.
 2. Si en registro.md ya hay un vídeo publicado hoy a partir de las 15:00, para: la tarea diaria publica solo 1. (El estreno del 2026-12-22 a las 10:13 no cuenta: ese día también toca vídeo por la tarde.)
 3. Elige la ilusión y verifica nombre y explicación con búsqueda web.
@@ -53,4 +55,3 @@ Sin destellos ni parpadeos de más de 2 por segundo en zonas grandes, ni franjas
 - Retención: 20-30 s; reto → pausa para contestar → demostración en pantalla → final que invite a volver a mirar (bucle).
 - Pide una respuesta concreta antes de dar la solución, y da la solución también dentro del vídeo, no solo en la descripción.
 - Variedad: ilusión, paleta, música y estructura distintas de los últimos 5. Nunca repitas un vídeo.
-- Aviso: el vídeo del 26 dic (Poggendorff) no se publicó por un 429 en la subida (ver registro.md).

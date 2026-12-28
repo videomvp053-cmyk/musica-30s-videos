@@ -12,6 +12,8 @@ El objetivo del canal es entrar en el Programa de Socios de YouTube. YouTube rev
 - Mira registro.md: si un tema tiene muchas visitas, repite el TEMA con otro ángulo, nunca el mismo vídeo.
 
 ## Pasos
+> **SUBIDA (desde el 28 dic 2026): sigue `SUBIDA.md`, en la raíz. Los vídeos nuevos van a `cola.md` y se suben por la mañana. Eso sustituye a los pasos de subida, registro y redes de este archivo; los datos de conexión, título, descripción y etiquetas siguen valiendo.**
+
 1. Clona este repo y lee `registro.md` para no repetir temas. Si existe la sección «Aprendizajes semanales» (al final), síguela al elegir tema, gancho y título.
 2. **Elige tema y formato**, rotando para que el canal no sea repetitivo (requisito de monetización de YouTube):
    - Temas: música, ciencia, historia, cuerpo humano, animales, idiomas/palabras, espacio, inventos, geografía, comida. No más de 2 vídeos seguidos del mismo tema.
@@ -54,4 +56,3 @@ El objetivo del canal es entrar en el Programa de Socios de YouTube. YouTube rev
 - Retención: gancho de 1,5 s o menos que prometa una respuesta; pausa de 1-2 s con «¿tú qué dices?» antes de revelar; respuesta al final para que el vídeo enganche con el principio (bucle); 25-35 s.
 - Comentarios: termina pidiendo una respuesta de una palabra (como «escribe DÍA o AÑO», que es lo único que ha traído comentarios).
 - Variedad: cada vídeo tiene tema, formato y diseño distintos de los últimos 5. Nunca repitas un vídeo: repite solo el tipo de pregunta, con otro tema.
-- Aviso: desde el 24 dic la subida de las 20:3x falla (429 o throttled). Hay 3 vídeos hechos sin publicar (ver los errores en registro.md).
