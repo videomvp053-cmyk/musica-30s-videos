@@ -46,6 +46,7 @@ Estados: pendiente → subido (privado, programado) → publicado. Quita las ent
 - Registro: música · pregunta + mecanismo + giro
 
 ### 2026-12-28-hexagonos-abejas
+- OJO, TikTok: Naiara ya lo subió a mano el 2026-12-28 a en30segundos___ (prueba: los vídeos publicados con Buffer tienen 0-4 vistas). El 30 dic, publicar solo en YouTube, Instagram e historia; NO en TikTok.
 - Título: ¿Por qué las abejas hacen hexágonos y no círculos? 🐝 #shorts #animales
 - Descripción: Con círculos quedarían huecos (≈9 % del espacio), y solo el triángulo, el cuadrado y el hexágono encajan sin dejarlos. Con la misma superficie, el hexágono es el que necesita menos pared, y eso importa: fabricar 1 kg de cera les cuesta unos 7 kg de miel. Se sospechaba desde el año 36 a. C. y no se demostró hasta 1999. / ¿Qué habías dicho: TRIÁNGULO, CUADRADO o HEXÁGONO? / #abejas #geometria #curiosidades
 - Etiquetas: abejas, panal, hexágono, geometría, teorema del panal, cera de abeja, animales, curiosidades
