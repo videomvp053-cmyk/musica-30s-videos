@@ -4,7 +4,7 @@ Estados: pendiente → subido (privado, programado) → publicado. Quita las ent
 
 | Hueco | Canal | Archivo | Estado | ID YouTube |
 |---|---|---|---|---|
-| 2026-12-28 13:33 | En 30 Segundos | videos/2026-12-24-palabras-arabe.mp4 | pendiente | |
+| 2026-12-28 13:33 | En 30 Segundos | videos/2026-12-24-palabras-arabe.mp4 | subido | chZTSIQ-hmE |
 | 2026-12-28 19:17 | Ojo al Engaño | ojo-al-engano/videos/2026-12-27-globo-postimagen.mp4 | pendiente | |
 | 2026-12-28 20:33 | En 30 Segundos | videos/2026-12-27-pacifico-continentes.mp4 | pendiente | |
 | 2026-12-29 13:33 | En 30 Segundos | videos/2026-12-25-velcro-bardana.mp4 | pendiente | |
@@ -14,6 +14,7 @@ Estados: pendiente → subido (privado, programado) → publicado. Quita las ent
 ## Intentos de subida (los dos canales)
 - 2026-12-28 01:05 · globo-postimagen · «throttled without retry»
 - 2026-12-28 09:39 · palabras-arabe (tarea de la mañana, 1.ª ejecución) · NO funcionó: «throttled without retry» · sin vídeo creado que comprobar, publishAt sin probar. Se para aquí: globo-postimagen y pacifico-continentes no se han intentado. Van 2 de 4 intentos hoy.
+- 2026-12-28 12:39 · palabras-arabe (tarea de la mañana, 2.ª ejecución) · SÍ funcionó: ID chZTSIQ-hmE, privado · publishAt quedó puesto: 13:33 (12:33Z). Van 3 de 4 intentos hoy.
 
 ## Textos
 
