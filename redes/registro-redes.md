@@ -12,6 +12,7 @@
 | videos/2026-12-26-cosquillas-cerebro.mp4 | 2ra7f8DmXRM | publicado (Buffer, id 17878161855642625) | https://tiktok.com/@en30segundos___/video/7723591708792999201 |
 | videos/2026-12-27-lengua-camaleon.mp4 | ipPlEEEk7Vc | publicado (Buffer, id 18115013300216285) | https://tiktok.com/@en30segundos___/video/7723963333035969831 |
 | videos/2026-12-24-palabras-arabe.mp4 | chZTSIQ-hmE | publicado (Buffer, id 18117320258236080) | https://tiktok.com/@en30segundos___/video/7724332866959625511 |
+| videos/2026-12-27-pacifico-continentes.mp4 | K-M6PtZg-rY | publicado (Buffer, id 17964041007295043) | https://tiktok.com/@en30segundos___/video/7724441174588591399 |
 | videos/2026-12-28-hexagonos-abejas.mp4 | (pendiente, 30 dic 13:33) | pendiente: publicar el 30 dic | YA PUBLICADO a mano por Naiara el 2026-12-28 (prueba): NO repetir en TikTok |
 | ojo-al-engano/videos/2026-12-22-mas-oscuro.mp4 | B6rdrnugW_8 | https://www.instagram.com/reel/DhSydUkIu7N/ | https://tiktok.com/@ojoalengano/video/7722570036694699303 |
 | ojo-al-engano/videos/2026-12-22-rueda-fantasma.mp4 | gPkZQ5bVLYg | https://www.instagram.com/reel/DhSyf14On-d/ | https://tiktok.com/@ojoalengano/video/7722571268167339297 |
@@ -35,3 +36,4 @@
 | 2026-12-27 | en30segundos__ | lengua-camaleon |
 | 2026-12-28 | en30segundos__ | palabras-arabe |
 | 2026-12-28 | ojoalengano | globo-postimagen |
+| 2026-12-28 | en30segundos__ | pacifico-continentes |

@@ -12,6 +12,7 @@ Estados: pendiente → subido (privado, programado) → publicado. Quita las ent
 | 2026-12-29 20:33 | En 30 Segundos | videos/2026-12-26-trastes-guitarra.mp4 | pendiente | |
 | 2026-12-30 13:33 | En 30 Segundos | videos/2026-12-28-hexagonos-abejas.mp4 | pendiente | |
 | 2026-12-30 19:17 | Ojo al Engaño | ojo-al-engano/videos/2026-12-28-zapatos-cebra.mp4 | pendiente | |
+| 2026-12-30 20:33 | En 30 Segundos | videos/2026-12-28-saturno-flota.mp4 | pendiente | |
 
 ## Intentos de subida (los dos canales)
 - 2026-12-28 01:05 · globo-postimagen · «throttled without retry»
@@ -52,6 +53,15 @@ Estados: pendiente → subido (privado, programado) → publicado. Quita las ent
 - Descripción: Con círculos quedarían huecos (≈9 % del espacio), y solo el triángulo, el cuadrado y el hexágono encajan sin dejarlos. Con la misma superficie, el hexágono es el que necesita menos pared, y eso importa: fabricar 1 kg de cera les cuesta unos 7 kg de miel. Se sospechaba desde el año 36 a. C. y no se demostró hasta 1999. / ¿Qué habías dicho: TRIÁNGULO, CUADRADO o HEXÁGONO? / #abejas #geometria #curiosidades
 - Etiquetas: abejas, panal, hexágono, geometría, teorema del panal, cera de abeja, animales, curiosidades
 - Registro: animales/geometría · «¿por qué tiene esta forma?»: círculos con huecos + teselas (pentágono falla) + pausa-quiz A/B/C + barras de perímetro + miel→cera + giro histórico · programa guiones/2026-12-28-1340-hexagonos-abejas.py
+
+### 2026-12-28-saturno-flota
+- Título: ¿Saturno flotaría en el agua? 🪐 #shorts #espacio
+- Descripción: Su densidad media es de 0,69 g/cm³, menos que el agua: ocupa como 764 Tierras, pero pesa como 95, porque es casi todo hidrógeno y helio. Trampa: es una media; sin superficie sólida, en una bañera se desharía y su núcleo, más denso, se hundiría. / ¿Qué habías dicho: FLOTA o SE HUNDE? / #saturno #espacio #curiosidades
+- Etiquetas: Saturno, planetas, densidad, espacio, astronomía, sistema solar, flotar, curiosidades
+- Registro: espacio · experimento en bañera (caen Tierra, Júpiter y Urano y se hunden según su densidad) + pausa FLOTA/SE HUNDE + matriz de 764 puntos (volumen) con 95 encendidos (masa) + trampa: el gas sube y el núcleo se hunde + final en bucle · programa guiones/2026-12-28-2040-saturno-flota.py
+- Aspecto: baño de azulejos rosa, bañera blanca en corte con agua turquesa, letras ciruela y coral; vals de marimba en fa mayor a 144 con «plof», salpicaduras y burbujas
+- Historia de Instagram: color FF5C52, texto «¿FLOTA O SE HUNDE?», inicio 0, dur 9 (la caída de Saturno empieza a los 16 s)
+- Fuentes: NASA NSSDC Planetary Fact Sheet (densidades: Tierra 5514, Júpiter 1326, Urano 1270, Saturno 687 kg/m³) y Saturn Fact Sheet (volumen 763,59 y masa 95,16 veces la Tierra); IFLScience, «Is NASA's claim that Saturn could float on water really true?» (salvedad del núcleo)
 
 ### 2026-12-27-globo-postimagen y 2026-12-26-teleferico-poggendorff
 Título, descripción, etiquetas, formato y aspecto: en ojo-al-engano/registro.md, en las notas de error del 27 y del 26 dic.
