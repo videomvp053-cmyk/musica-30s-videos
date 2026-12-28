@@ -11,6 +11,7 @@ Estados: pendiente → subido (privado, programado) → publicado. Quita las ent
 | 2026-12-29 19:17 | Ojo al Engaño | ojo-al-engano/videos/2026-12-26-teleferico-poggendorff.mp4 | pendiente | |
 | 2026-12-29 20:33 | En 30 Segundos | videos/2026-12-26-trastes-guitarra.mp4 | pendiente | |
 | 2026-12-30 13:33 | En 30 Segundos | videos/2026-12-28-hexagonos-abejas.mp4 | pendiente | |
+| 2026-12-30 19:17 | Ojo al Engaño | ojo-al-engano/videos/2026-12-28-zapatos-cebra.mp4 | pendiente | |
 
 ## Intentos de subida (los dos canales)
 - 2026-12-28 01:05 · globo-postimagen · «throttled without retry»
@@ -54,3 +55,11 @@ Estados: pendiente → subido (privado, programado) → publicado. Quita las ent
 
 ### 2026-12-27-globo-postimagen y 2026-12-26-teleferico-poggendorff
 Título, descripción, etiquetas, formato y aspecto: en ojo-al-engano/registro.md, en las notas de error del 27 y del 26 dic.
+
+### 2026-12-28-zapatos-cebra
+- Título: ¿Estos zapatos caminan o patinan? 👟 #shorts
+- Descripción: Parece que dan pasos, pero los dos zapatos avanzan a la vez y siempre a la misma velocidad. El azul casi se pierde sobre el negro y el amarillo sobre el blanco: con menos contraste, el movimiento parece más lento. Se llama ilusión de los pasos y la estudió el psicólogo Stuart Anstis; la causa exacta aún se discute. / ¿Qué te engaña más: los ZAPATOS o la ORUGA? Dímelo en comentarios. / #ilusionoptica #retovisual #percepcion
+- Etiquetas: ilusión óptica, ilusiones ópticas, reto visual, ilusión de los pasos, movimiento aparente, contraste, percepción visual, engaño visual
+- Registro (ilusión · formato y aspecto): ilusión de los pasos (dos zapatos a la misma velocidad que parecen caminar) · pregunta «¿caminan o patinan?» mirando un punto + rayas que se borran con regla en punteras y talones + dos congelados con el porqué + camión que barre la escena + oruga que parece estirarse, con calibre; paso de cebra visto desde arriba, placa de calle azul, zapatos amarillo y azul marino, coches parados; funk de clavinet a 108 con pisadas alternas que desaparecen sin rayas; final que enlaza con el inicio
+- Historia de Instagram: color FFE629, texto «¿CAMINAN O PATINAN?», inicio 0, dur 6,5 (después se ve la respuesta)
+- Fuentes: Anstis 2004 (doi 10.1068/p3211) y Howe et al. 2006 (PMC2637218), que propone otra explicación
