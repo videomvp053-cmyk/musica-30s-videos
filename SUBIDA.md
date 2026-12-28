@@ -6,10 +6,11 @@ Este archivo manda sobre los pasos de subida de los dos PROCESO.md.
 Del 24 al 27 dic fallaron 6 subidas de tarde. Datos: el enlace de GitHub responde 200; ninguna subida hecha hacia las 13:3x ha fallado; las de 19:2x-20:5x dan 429; tras varios reintentos sale «throttled without retry».
 - Límite confirmado en la ayuda de Zapier: plan gratuito = 5 subidas a YouTube cada 24 h, sumando los dos canales.
 - Hipótesis (sin confirmar): además hay un cupo diario de YouTube compartido, que se renueva a medianoche del Pacífico (09:00 en España) y por la tarde está agotado. Los reintentos parecen gastar el límite de Zapier.
+- 28 dic: a las 09:39 «throttled»; a las 12:39, dos subidas correctas con publishAt puesto. Por eso se quitó la pasada de las 09:38.
 
 ## Reglas
-1. Se CREA por la tarde y se SUBE por la mañana. Cada vídeo terminado va a `cola.md`.
-2. Máximo 4 intentos de subida al día entre los dos canales, contando los fallidos. Se anotan en «Intentos» de `cola.md`.
+1. Se CREA por la tarde y se SUBE a mediodía (12:38, con segunda pasada a las 14:38). Cada vídeo terminado va a `cola.md`.
+2. Máximo 5 intentos de subida al día (el límite de Zapier) entre los dos canales, contando los fallidos. Se anotan en «Intentos» de `cola.md`.
 3. Un solo intento por vídeo y ejecución. Al primer 429 o «throttled», PARA: no reintentes ni sigas con el siguiente.
 4. No esquives el límite con peticiones directas a la API para subir, ni con otra cuenta.
 5. Antes de subir, mira la lista de subidas del canal para no duplicar. Los vídeos privados o programados pueden no salir en ella: mira también el ID en `cola.md`.
@@ -33,4 +34,4 @@ A. PUBLICAR lo que toca ahora en su canal, según `cola.md`:
 B. CREAR un vídeo nuevo con el PROCESO.md del canal, sin subirlo: push del mp4 y entrada completa en `cola.md`, en el primer hueco libre de ese canal. Si el canal ya tiene 4 vídeos o más en cola sin publicar, no crees otro.
 
 ## Huecos
-En 30 Segundos: 13:33 y 20:33. Ojo al Engaño: 19:17. (Si la revisión semanal cambia el reparto, valen los horarios de las tareas; máximo 4 subidas al día en total.)
+En 30 Segundos: 13:33 y 20:33. Ojo al Engaño: 19:17. (Si la revisión semanal cambia el reparto, valen los horarios de las tareas; máximo 4 vídeos al día en total.)
