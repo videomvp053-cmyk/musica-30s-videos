@@ -13,6 +13,7 @@ Estados: pendiente → subido (privado, programado) → publicado. Quita las ent
 
 ## Intentos de subida (los dos canales)
 - 2026-12-28 01:05 · globo-postimagen · «throttled without retry»
+- 2026-12-28 09:39 · palabras-arabe (tarea de la mañana, 1.ª ejecución) · NO funcionó: «throttled without retry» · sin vídeo creado que comprobar, publishAt sin probar. Se para aquí: globo-postimagen y pacifico-continentes no se han intentado. Van 2 de 4 intentos hoy.
 
 ## Textos
 
