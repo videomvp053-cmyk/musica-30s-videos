@@ -14,6 +14,7 @@ Estados: pendiente → subido (privado, programado) → publicado. Quita las ent
 | 2026-12-30 19:17 | Ojo al Engaño | ojo-al-engano/videos/2026-12-28-zapatos-cebra.mp4 | pendiente | |
 | 2026-12-30 20:33 | En 30 Segundos | videos/2026-12-28-saturno-flota.mp4 | pendiente | |
 | 2026-12-31 13:33 | En 30 Segundos | videos/2026-12-29-hervir-everest.mp4 | pendiente | |
+| 2026-12-31 19:17 | Ojo al Engaño | ojo-al-engano/videos/2026-12-29-paraguas-pelota.mp4 | pendiente | |
 
 ## Intentos de subida (los dos canales)
 - 2026-12-28 01:05 · globo-postimagen · «throttled without retry»
@@ -86,3 +87,12 @@ Título, descripción, etiquetas, formato y aspecto: en ojo-al-engano/registro.m
 - Registro (ilusión · formato y aspecto): ilusión de los pasos (dos zapatos a la misma velocidad que parecen caminar) · pregunta «¿caminan o patinan?» mirando un punto + rayas que se borran con regla en punteras y talones + dos congelados con el porqué + camión que barre la escena + oruga que parece estirarse, con calibre; paso de cebra visto desde arriba, placa de calle azul, zapatos amarillo y azul marino, coches parados; funk de clavinet a 108 con pisadas alternas que desaparecen sin rayas; final que enlaza con el inicio
 - Historia de Instagram: color FFE629, texto «¿CAMINAN O PATINAN?», inicio 0, dur 6,5 (después se ve la respuesta)
 - Fuentes: Anstis 2001 (doi 10.1068/p3211) y Howe et al. 2006 (PMC2637218), que propone otra explicación
+
+### 2026-12-29-paraguas-pelota
+- Título: ¿La pelota crece o no cambia? Mira la margarita 🌂 #shorts
+- Descripción: La pelota mide siempre lo mismo: solo se abren y se cierran los paraguas. Tu cerebro la compara con lo que tiene al lado, y junto a cosas grandes parece más pequeña. Es la ilusión de Ebbinghaus en versión dinámica; en movimiento engaña más, se cree que porque cuesta más medir la pelota con la vista. / En el reto final, ¿pillaste cuál cambiaba de verdad: la 1, la 2 o la 3? Dímelo en comentarios. / #ilusionoptica #retovisual #percepcion
+- Etiquetas: ilusión óptica, ilusiones ópticas, reto visual, ilusión de Ebbinghaus, Ebbinghaus dinámico, percepción visual, tamaño aparente, engaño visual
+- Registro (ilusión · formato y aspecto): Ebbinghaus dinámico (una pelota que no cambia parece crecer y encoger) · pregunta «¿crece o no cambia?» mirando una margarita + aro rígido que cae y viaja con la pelota + los paraguas se van + comparación con líneas + reto de 3 pelotas en el que la 2 sí cambia, resuelto con aros; parque visto desde arriba, césped verde oscuro, paraguas rosa y crema que bailan, pelota naranja; ukelele, melódica y silbato de émbolo a 150, que sube y baja con los paraguas · programa ojo-al-engano/codigo/2026-12-29-paraguas-pelota.py
+- Historia de Instagram: color FFCC38, texto «¿CRECE O NO?», inicio 0, dur 6,2 (después cae el aro y se ve la respuesta)
+- Comprobado en píxeles: la pelota mide 131-132 px en todo el vídeo; en el reto, la 1 y la 3 miden 78-79 px y la 2 va de 62 a 83 px
+- Fuentes: Mruczek, Blair, Strother y Caplovitz 2015, «The Dynamic Ebbinghaus» (PMC4332331, doi 10.3389/fnhum.2015.00077): la ilusión aumenta mucho si el conjunto se mueve; su explicación es una hipótesis (incertidumbre sobre el tamaño)
