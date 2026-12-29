@@ -21,6 +21,7 @@
 | ojo-al-engano/videos/2026-12-24-jerseis-munker.mp4 | yh3HEjSOmno | https://www.instagram.com/reel/DhV1qxnTsiL/ | https://tiktok.com/@ojoalengano/video/7722938453108804903 |
 | ojo-al-engano/videos/2026-12-25-roscon-jastrow.mp4 | kboly0eFCfI | https://www.instagram.com/reel/DhYaoKhvKWM/ | https://tiktok.com/@ojoalengano/video/7723309920178785575 |
 | ojo-al-engano/videos/2026-12-27-globo-postimagen.mp4 | aj1daM3xpZY | https://www.instagram.com/reel/DhgIg5Ju_1l/ | https://tiktok.com/@ojoalengano/video/7724422028249287975 |
+| ojo-al-engano/videos/2026-12-26-teleferico-poggendorff.mp4 | jWj9Z6CF9Yg | https://www.instagram.com/reel/DhitRiuuSUS/ | https://tiktok.com/@ojoalengano/video/7724793337135336737 |
 
 ## Historias
 | Fecha | Cuenta | Vídeo que promociona |
@@ -39,3 +40,4 @@
 | 2026-12-28 | ojoalengano | globo-postimagen |
 | 2026-12-28 | en30segundos__ | pacifico-continentes |
 | 2026-12-29 | en30segundos__ | velcro-bardana |
+| 2026-12-29 | ojoalengano | teleferico-poggendorff |
