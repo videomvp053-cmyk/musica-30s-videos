@@ -15,6 +15,7 @@ Estados: pendiente → subido (privado, programado) → publicado. Quita las ent
 | 2026-12-30 20:33 | En 30 Segundos | videos/2026-12-28-saturno-flota.mp4 | pendiente | |
 | 2026-12-31 13:33 | En 30 Segundos | videos/2026-12-29-hervir-everest.mp4 | pendiente | |
 | 2026-12-31 19:17 | Ojo al Engaño | ojo-al-engano/videos/2026-12-29-paraguas-pelota.mp4 | pendiente | |
+| 2026-12-31 20:33 | En 30 Segundos | videos/2026-12-29-ojos-buho.mp4 | pendiente | |
 
 ## Intentos de subida (los dos canales)
 - 2026-12-28 01:05 · globo-postimagen · «throttled without retry»
@@ -76,6 +77,16 @@ Estados: pendiente → subido (privado, programado) → publicado. Quita las ent
 - Aspecto: noche alpina verde pizarra con nieve lenta, ollas de acero en corte sobre hornillos de llama azul, naranja llama y azul hielo; kalimba (Karplus-Strong) en la menor a 96 con contrabajo, burbujeo y silbido de tetera al hervir
 - Historia de Instagram: color FF7A1A, texto «¿DÓNDE HIERVE ANTES?», inicio 0, dur 5,5 (la respuesta sale a los 6 s)
 - Fuentes: Meteored, «¿Por qué el agua hierve antes en la montaña?» (100 °C a 1013 hPa, ≈90 °C a 3.000 m, ≈80 °C a 6.000 m, algo menos de 70 °C en el Everest; arroz 15 → 29 min a 4.000 m); J. M. Viñas, divulgameteo.es, «Punto de ebullición y altitud»; Billiken, «¿Por qué una olla a presión cocina más rápido?» (≈120 °C)
+
+### 2026-12-29-ojos-buho
+- Título: Los ojos del búho, ¿son BOLAS o TUBOS? 🦉 #shorts #animales
+- Descripción: Son tubos, y un anillo de huesecillos los deja clavados en el cráneo: el búho no puede mover los ojos, así que gira la cabeza, hasta 270 grados. Para no cortarse la sangre tiene 14 vértebras en el cuello (tú, 7), arterias que pasan por huecos de hueso unas 10 veces más anchos que ellas y depósitos de sangre bajo la mandíbula. / ¿Qué habías dicho: BOLAS o TUBOS? Escríbelo en comentarios. / #buho #animales #curiosidades
+- Etiquetas: búho, lechuza, ojos del búho, animales, aves rapaces, anatomía animal, girar la cabeza, curiosidades
+- Registro: animales · quiz A/B «por dentro» (búho que cae a la rama y vigila con cuenta atrás + rayos X del cráneo con ojos en tubo y anillo esclerótico + tu ojo gira / el suyo no + vista cenital con dial 0→270° + tres trucos del cuello: 7 vs 14 vértebras que caen, arteria suelta en un hueco 10 veces más ancho, depósitos de sangre que se hinchan + final en bucle) · programa guiones/2026-12-29-2040-ojos-buho.py
+- Aspecto: cuaderno de campo, papel cuadriculado crema con margen rojo y cinta adhesiva mostaza, tinta azul marino, mostaza y tomate, placa de rayos X azul; pizzicato y flauta en re dórico a 112 con ulular de búho, clics del dial cada 30° y vértebras que caen
+- Historia de Instagram: color E04D38, texto «¿BOLAS O TUBOS?», inicio 0, dur 5,8 (la respuesta sale a los 6 s)
+- Fuentes: Johns Hopkins / ScienceDaily, «Mystery of owl's head-turning abilities solved» (31 ene 2013; de Kok-Mercado, Gailloud y otros, Science 1 feb 2013): hasta 270°, 14 vértebras cervicales, huecos unas 10 veces el diámetro de la arteria, depósitos de sangre bajo la mandíbula; American Bird Conservancy, «Amazing facts about owl eyes» (ojos alargados, anillos escleróticos que los fijan); National Geographic, «How owls twist their heads almost 360 degrees»
+- Nota: las fuentes dan «270°» sin aclarar del todo si es hacia cada lado; el vídeo y la descripción dicen «hasta 270°», sin más
 
 ### 2026-12-27-globo-postimagen y 2026-12-26-teleferico-poggendorff
 Título, descripción, etiquetas, formato y aspecto: en ojo-al-engano/registro.md, en las notas de error del 27 y del 26 dic.
