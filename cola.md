@@ -64,7 +64,7 @@ Estados: pendiente → subido (privado, programado) → publicado. Quita las ent
 - Etiquetas: Saturno, planetas, densidad, espacio, astronomía, sistema solar, flotar, curiosidades
 - Registro: espacio · experimento en bañera (caen Tierra, Júpiter y Urano y se hunden según su densidad) + pausa FLOTA/SE HUNDE + matriz de 764 puntos (volumen) con 95 encendidos (masa) + trampa: el gas sube y el núcleo se hunde + final en bucle · programa guiones/2026-12-28-2040-saturno-flota.py
 - Aspecto: baño de azulejos rosa, bañera blanca en corte con agua turquesa, letras ciruela y coral; vals de marimba en fa mayor a 144 con «plof», salpicaduras y burbujas
-- Historia de Instagram: color FF5C52, texto «¿FLOTA O SE HUNDE?», inicio 0, dur 9 (la caída de Saturno empieza a los 16 s)
+- Historia de Instagram: color FF5C52, texto «¿FLOTA O SE HUNDE?», inicio 0, dur 9 (la caída de Saturno empieza a los 13,4 s)
 - Fuentes: NASA NSSDC Planetary Fact Sheet (densidades: Tierra 5514, Júpiter 1326, Urano 1270, Saturno 687 kg/m³) y Saturn Fact Sheet (volumen 763,59 y masa 95,16 veces la Tierra); IFLScience, «Is NASA's claim that Saturn could float on water really true?» (salvedad del núcleo)
 
 ### 2026-12-29-hervir-everest
@@ -73,7 +73,7 @@ Estados: pendiente → subido (privado, programado) → publicado. Quita las ent
 - Etiquetas: punto de ebullición, Everest, altitud, presión atmosférica, ciencia, cocina, olla a presión, curiosidades
 - Registro: ciencia/cocina · comparación A vs B con pausa (dos ollas y termómetros; el Everest hierve primero a ≈70 °C) + olla que sube por el perfil de la montaña (100 · 90 · 80 · 70) + columnas de aire (1/3) + giro «cocina peor» con relojes de arroz 15/29 min + olla exprés ≈120 °C + CTA «¿a qué altura vives?» · programa guiones/2026-12-29-1340-hervir-everest.py
 - Aspecto: noche alpina verde pizarra con nieve lenta, ollas de acero en corte sobre hornillos de llama azul, naranja llama y azul hielo; kalimba (Karplus-Strong) en la menor a 96 con contrabajo, burbujeo y silbido de tetera al hervir
-- Historia de Instagram: color FF7A1A, texto «¿DÓNDE HIERVE ANTES?», inicio 0, dur 7,5 (la respuesta sale a los 8,4 s)
+- Historia de Instagram: color FF7A1A, texto «¿DÓNDE HIERVE ANTES?», inicio 0, dur 5,5 (la respuesta sale a los 6 s)
 - Fuentes: Meteored, «¿Por qué el agua hierve antes en la montaña?» (100 °C a 1013 hPa, ≈90 °C a 3.000 m, ≈80 °C a 6.000 m, algo menos de 70 °C en el Everest; arroz 15 → 29 min a 4.000 m); J. M. Viñas, divulgameteo.es, «Punto de ebullición y altitud»; Billiken, «¿Por qué una olla a presión cocina más rápido?» (≈120 °C)
 
 ### 2026-12-27-globo-postimagen y 2026-12-26-teleferico-poggendorff

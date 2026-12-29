@@ -26,7 +26,12 @@ El objetivo del canal es entrar en el Programa de Socios de YouTube. YouTube rev
    - Respecto a los 5 últimos vídeos cambia: composición, paleta, ritmo, música, estructura y llamada final. Marca fija: tipografías Anton y DM Sans.
    - Texto y elementos importantes dentro de x 75-900 e y 180-1500 (la interfaz de Shorts tapa el resto).
    - Sin destellos rápidos. No dibujes personajes, logotipos ni obras de otros.
-5. Mira como mínimo 6 fotogramas: texto sin cortar, dibujo reconocible, sin huecos vacíos. Compáralos con los del último vídeo de `videos/`: si parecen el mismo, rehazlo.
+   - **Arranque (obligatorio desde el 29 dic 2026; manda sobre «Aprendizajes semanales»):**
+     a) La acción empieza antes de 0,5 s: algo grande cae, choca, crece o se llena. Un título con un dibujo quieto no vale. Los fotogramas de 0, 1,5 y 3 s tienen que verse claramente distintos.
+     b) La pregunta y sus dos opciones se leen en el primer fotograma.
+     c) No enseñes la respuesta en los 5 primeros segundos ni pongas antes un sello o texto que la adelante. La respuesta sale entre el segundo 6 y el 14, y después queda otra cosa por descubrir.
+     d) Entre 0 y 10 s, nada de pantallas de espera quietas: la cuenta atrás va con la escena en marcha.
+5. Mira como mínimo 6 fotogramas, siempre incluidos los de 0, 1,5 y 3 s: texto sin cortar, dibujo reconocible, sin huecos vacíos. Compáralos con los del último vídeo de `videos/`: si parecen el mismo, rehazlo.
 6. `git add`, commit y `git push` a `main`.
 7. Sube a YouTube con Zapier (acción YouTube «Upload Video», `youtube_upload_video`), SIEMPRE con connection_id `027c46e5-5d78-8bdb-b030-7e1721bd2b59` (hay otro canal conectado) y comprobando antes con find_channel que es el canal UCw6eO2O_hbIeQRH0L0mzEyw:
    - video: `https://raw.githubusercontent.com/videomvp053-cmyk/musica-30s-videos/main/videos/X.mp4`

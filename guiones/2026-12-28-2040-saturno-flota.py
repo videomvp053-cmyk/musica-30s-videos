@@ -16,7 +16,7 @@ import sys, math, subprocess, wave
 import numpy as np, cairocffi as cairo
 
 W, H, FPS = 1080, 1920, 30
-DUR = 33.0
+DUR = 30.4
 OUT = sys.argv[1]
 WAV = "/tmp/_saturno.wav"
 CX = 490
@@ -35,11 +35,11 @@ FLOOR_Y = TBOT - 16  # fondo interior
 # ---------- línea de tiempo
 T_INTRO = 3.0
 DROPS = [  # nombre, densidad, t de caída, x de reposo, radio, duración del hundimiento
-    ("TIERRA", "5,51", 4.0, 245, 58, 0.7),
-    ("JÚPITER", "1,33", 6.6, 455, 92, 1.9),
-    ("URANO", "1,27", 9.4, 690, 72, 2.6),
+    ("TIERRA", "5,51", 0.5, 245, 58, 0.7),
+    ("JÚPITER", "1,33", 4.0, 455, 92, 1.9),
+    ("URANO", "1,27", 6.8, 690, 72, 2.6),
 ]
-T_ASK, T_SDROP, T_WHY, T_MASS, T_GAS, T_TRAP, T_END = 12.9, 16.0, 19.6, 21.9, 23.4, 25.0, 29.6
+T_ASK, T_SDROP, T_WHY, T_MASS, T_GAS, T_TRAP, T_END = 10.3, 13.4, 17.0, 19.3, 20.8, 22.4, 27.0  # arranque acortado 2,6 s (29 dic)
 FALL = 0.55
 SAT_R = 84
 
@@ -338,7 +338,7 @@ def frame(ctx, t):
         a = fade(t, T_INTRO, T_ASK, 0.3)
         text(ctx, "PRIMERO, LOS DEMÁS", CX, 300, 84, "Anton", PLUM, a)
         text(ctx, "Más denso que el agua (más de 1) → se hunde", CX, 370, 34, "DM Sans", PLUM, a, bold=True)
-        if t > 9.4: text(ctx, "Cuanto más se acerca a 1, más despacio baja", CX, 425, 34, "DM Sans", CORAL, a * ease((t - 9.6) / 0.4), bold=True)
+        if t > 6.8: text(ctx, "Cuanto más se acerca a 1, más despacio baja", CX, 425, 34, "DM Sans", CORAL, a * ease((t - 7.0) / 0.4), bold=True)
     elif t < T_SDROP:
         a = fade(t, T_ASK, T_SDROP, 0.25)
         sc = pop((t - T_ASK) / 0.5)
@@ -375,7 +375,7 @@ def frame(ctx, t):
         if y is None or drain >= 1: continue
         rr = r * (1 - drain)
         if rr < 2: continue
-        x = xr if y > SURF else CX + (xr - CX) * cl((y - 620) / (SURF - 620))
+        x = xr if y > SURF or name == "TIERRA" else CX + (xr - CX) * cl((y - 620) / (SURF - 620))
         PLANET[name](ctx, x, y + drain * 40, rr, t * 0.05)
     # Saturno
     sy = sat_float_y(t)

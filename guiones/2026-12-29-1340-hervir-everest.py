@@ -33,10 +33,10 @@ STEEL = (0.70, 0.75, 0.78); STEEL_D = (0.42, 0.47, 0.50); WATER = (0.35, 0.68, 0
 RED = (0.93, 0.25, 0.22); MINT = (0.45, 0.90, 0.70); ROCK = (0.30, 0.38, 0.40); ROCK_D = (0.20, 0.27, 0.29)
 
 # escenas (inicio, fin)
-ESC = [(0.0, 3.4), (3.4, 6.6), (6.6, 12.0), (12.0, 18.2), (18.2, 24.0), (24.0, 29.6), (29.6, 34.0)]
+ESC = [(0.0, 2.8), (2.8, 5.0), (5.0, 10.4), (10.4, 16.6), (16.6, 22.4), (22.4, 28.0), (28.0, 32.4)]  # arranque acortado (29 dic)
 DUR = ESC[-1][1]
-T_BOIL_EV = 8.4      # el Everest rompe a hervir
-T_BOIL_PL = 10.4     # la playa llega a 100
+T_BOIL_EV = 6.0      # el Everest rompe a hervir
+T_BOIL_PL = 8.6     # la playa llega a 100
 
 def clamp(x, a=0.0, b=1.0): return max(a, min(b, x))
 def ease(x): x = clamp(x); return x * x * (3 - 2 * x)
@@ -99,7 +99,7 @@ while tb < DUR - 0.5:
 for k in range(26): bubble(T_BOIL_EV - 0.6 + k * 0.13, 0.04)
 for k in range(14): bubble(T_BOIL_PL - 0.3 + k * 0.11, 0.04)
 whistle(T_BOIL_EV, 0.9)
-for i in range(3): tone(ESC[1][0] + 0.5 + i * 0.8, 88, 0.15, 0.06)      # tic tic tic de la pausa
+for i in range(3): tone(ESC[1][0] + 0.3 + i * 0.6, 88, 0.15, 0.06)      # tic tic tic de la pausa
 for j, m in enumerate([76, 79, 83, 88]): ks(ESC[5][0] + 0.1 + j * 0.08, m, 0.8, 0.12)   # giro
 au *= np.minimum(1, (DUR - tt) / 0.8); au = au / np.max(np.abs(au)) * 0.85
 wv = wave.open(WAV, "wb"); wv.setnchannels(1); wv.setsampwidth(2); wv.setframerate(SR)
@@ -231,12 +231,8 @@ def duel(ctx, t, a, phase):
     """dos ollas lado a lado (escenas 0-2). phase: 0 gancho, 1 pausa, 2 revelación"""
     lx, rx, by = 300, 740, 1190
     # temperaturas
-    if phase == 0:
-        tl = tr = 22 + 6 * clamp(t / 3)
-    else:
-        k = t - ESC[1][0]
-        tl = min(100, 28 + 72 * clamp(k / (T_BOIL_PL - ESC[1][0])))
-        tr = min(70, 28 + 72 * clamp(k / (T_BOIL_PL - ESC[1][0])))
+    # los termómetros suben desde el primer fotograma
+    tl = 22 + 78 * clamp(t / T_BOIL_PL); tr = min(70, tl)
     bl = clamp((t - T_BOIL_PL + 0.4) / 0.8) if phase == 2 else 0.05
     br = clamp((t - T_BOIL_EV + 0.4) / 0.8) if phase == 2 else 0.05
     pot(ctx, lx, by, 0.74, t, bl, a, seed=1)
@@ -249,19 +245,20 @@ def duel(ctx, t, a, phase):
     text(ctx, "0 m", lx, 1478, 36, "DM Sans", ICE, 0.85 * a, bold=True)
     text(ctx, "8.849 m", rx, 1478, 36, "DM Sans", SNOW, 0.85 * a, bold=True)
     # lecturas de temperatura sobre cada olla
-    if phase == 2:
+    if True:
         text(ctx, f"{tl:.0f} °C", lx, 720, 64, col=FLAME if tl >= 99.5 else SNOW, a=a)
         text(ctx, f"{tr:.0f} °C", rx, 720, 64, col=FLAME if tr >= 69.5 else SNOW, a=a)
 
 def frame(ctx, t):
     background(ctx, t)
+    if t < ESC[2][1] + 0.35:   # las ollas no parpadean entre escenas
+        duel(ctx, t, 1.0 if t < ESC[2][1] else scene_alpha(t, 2), 2 if t >= ESC[2][0] else 1)
     # ---- 0 gancho
     a = scene_alpha(t, 0)
     if a > 0:
         text(ctx, "¿DÓNDE HIERVE", CX, 330, 118, a=a)
         text(ctx, "ANTES EL AGUA?", CX, 460, 118, col=FLAME, a=a)
         pill(ctx, "MISMO FUEGO · MISMA OLLA", CX, 590, 44, SNOW, SLATE, a)
-        duel(ctx, t, a, 0)
     # ---- 1 pausa
     a = scene_alpha(t, 1)
     if a > 0:
@@ -271,14 +268,12 @@ def frame(ctx, t):
         text(ctx, "¿TÚ QUÉ DICES?", 0, 0, 120, col=FLAME, a=a); ctx.restore()
         text(ctx, "PLAYA  o  EVEREST", CX, 480, 60, "DM Sans", SNOW, a, bold=True)
         for i in range(3):
-            on = k > 0.5 + i * 0.8
+            on = k > 0.3 + i * 0.6
             ctx.arc(CX - 60 + i * 60, 580, 16, 0, 2 * math.pi)
             ctx.set_source_rgba(*(FLAME if on else STEEL_D), a); ctx.fill()
-        if ESC[2][0] - 0.01 > t: duel(ctx, t, a, 1)
     # ---- 2 revelación
     a = scene_alpha(t, 2)
     if a > 0:
-        duel(ctx, t, a if t < ESC[2][1] else a, 2)
         k = t - T_BOIL_EV
         if k > 0:
             sc = back(k / 0.5)
