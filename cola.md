@@ -18,6 +18,7 @@ Estados: pendiente → subido (privado, programado) → publicado. Quita las ent
 | 2026-12-31 20:33 | En 30 Segundos | videos/2026-12-29-ojos-buho.mp4 | pendiente | |
 | 2027-01-01 13:33 | En 30 Segundos | videos/2026-12-30-ene-rabito.mp4 | pendiente | |
 | 2027-01-01 19:17 | Ojo al Engaño | ojo-al-engano/videos/2026-12-30-trece-luces.mp4 | pendiente | |
+| 2027-01-01 20:33 | En 30 Segundos | videos/2026-12-30-palomitas-agua.mp4 | pendiente | |
 
 ## Intentos de subida (los dos canales)
 - 2026-12-28 01:05 · globo-postimagen · «throttled without retry»
@@ -101,6 +102,16 @@ Estados: pendiente → subido (privado, programado) → publicado. Quita las ent
 - Aspecto: escritorio de nogal de noche con vela, pergamino grande, tinta negra, bermellón, lapislázuli y oro; zanfona (bordón re-la) y laúd en re mixolidio a 100, golpe de la Ñ, tics de lacre, campanilla en la respuesta, rasgueo de pluma y papel
 - Historia de Instagram: color D7331C, texto «¿DE DÓNDE SALE?», inicio 0, dur 6 (la respuesta sale a los 6,6 s)
 - Fuentes: La Nación, «¿Cuál es el origen de la letra ñ?» (24-05-2023: nn abreviada con n y virgulilla; Alfonso X; castellano y gallego; annus → año, somnu → sueño, vinea → viña/vinha/vinya/vigna/vigne); escritores.org, «Historia de la Ñ» (la virgulilla era una n pequeña que derivó en raya; catalán ny, portugués nh, francés gn)
+
+### 2026-12-30-palomitas-agua
+- Título: ¿Qué hace explotar una palomita: AIRE o AGUA? 🍿 #shorts #comida
+- Descripción: El agua. Cada grano de maíz guarda alrededor de un 14 % de agua dentro de una cáscara muy dura. Hacia los 180 °C esa agua se convierte en vapor, la presión sube a unas 10 atmósferas y la cáscara revienta: el almidón se hincha como una espuma y ocupa unas 8 veces más. Un estudio de 2015, con cámaras de alta velocidad, apunta a que el «pop» lo hace el vapor que escapa, no la cáscara al romperse. Y los granos que no explotan suelen tener una grieta o estar demasiado secos. / ¿Qué habías dicho: AIRE o AGUA? Escríbelo en comentarios, solo una palabra. / #palomitas #ciencia #curiosidades
+- Etiquetas: palomitas, palomitas de maíz, por qué explotan las palomitas, ciencia en la cocina, física, presión de vapor, comida, curiosidades
+- Registro: comida/ciencia · quiz A/B «por dentro» con cuenta atrás (grano gigante que cae a la sartén + granos pequeños que tiemblan y uno estalla + termómetro que sube) + respuesta a los 6,3 s con corte del grano (cáscara, almidón, gotitas de agua 14 %) + gotas que se hacen burbujas de vapor y manómetro 1→10 atm («más de 4 veces una rueda de coche») + ¡PUM! a 180 °C: trozos de cáscara y espuma ×8 + salto con «pierna» de espuma a cámara lenta (0,02 s) + giro: el «pop» lo hace el vapor, no la cáscara (tarjetas ✗/✓ y ondas de sonido) + grano con grieta que pierde vapor y no llega a 10 atm + CTA de una palabra + final en bucle (vuelve a caer el grano) · programa guiones/2026-12-30-2040-palomitas-agua.py
+- Aspecto: fondo índigo-morado con granitos que suben, sartén de hierro sobre resistencia que se pone al rojo, grano dorado gigante, palomitas crema, acentos mantequilla, naranja fuego y azul agua; piano eléctrico (FM) con contrabajo andante y escobillas en sol mayor a 120 (Gmaj7-Em7-Cmaj7-D7), con pops de palomitas, tics de cuenta atrás, campanilla en la respuesta, chisporroteo y silbido de vapor · 32 s
+- Historia de Instagram: color FF6A2B, texto «¿AIRE O AGUA?», inicio 0, dur 6 (la respuesta sale a los 6,3 s)
+- Fuentes: Virot y Ponomarenko 2015, «Popcorn: critical temperature, jump and sound», J. R. Soc. Interface (PMC4345489): revienta hacia 180 °C (96 % de los granos a 180 °C), presión ≈10 bar al romperse la cáscara, el almidón forma una «pierna» que lo hace saltar, el sonido se atribuye (hipótesis) al vapor liberado y no a la fractura, vídeo a 2.900 imágenes/s, densidad de 1.300 a 160 kg/m³ (≈8 veces); Billiken, «¿Por qué explotan los granos de maíz…?» (humedad ≈14 %; con poca humedad o la cáscara rota no explotan)
+- Nota: «más de 4 veces una rueda de coche» toma una rueda de turismo a ≈2,2-2,5 bar (10 / 2,5 = 4)
 
 ### 2026-12-27-globo-postimagen y 2026-12-26-teleferico-poggendorff
 Título, descripción, etiquetas, formato y aspecto: en ojo-al-engano/registro.md, en las notas de error del 27 y del 26 dic.
