@@ -17,6 +17,7 @@ Estados: pendiente → subido (privado, programado) → publicado. Quita las ent
 | 2026-12-31 19:17 | Ojo al Engaño | ojo-al-engano/videos/2026-12-29-paraguas-pelota.mp4 | pendiente | |
 | 2026-12-31 20:33 | En 30 Segundos | videos/2026-12-29-ojos-buho.mp4 | pendiente | |
 | 2027-01-01 13:33 | En 30 Segundos | videos/2026-12-30-ene-rabito.mp4 | pendiente | |
+| 2027-01-01 19:17 | Ojo al Engaño | ojo-al-engano/videos/2026-12-30-trece-luces.mp4 | pendiente | |
 
 ## Intentos de subida (los dos canales)
 - 2026-12-28 01:05 · globo-postimagen · «throttled without retry»
@@ -120,3 +121,12 @@ Título, descripción, etiquetas, formato y aspecto: en ojo-al-engano/registro.m
 - Historia de Instagram: color FFCC38, texto «¿CRECE O NO?», inicio 0, dur 6,2 (después cae el aro y se ve la respuesta)
 - Comprobado en píxeles: la pelota mide 131-132 px en todo el vídeo; en el reto, la 1 y la 3 miden 78-79 px y la 2 va de 62 a 83 px
 - Fuentes: Mruczek, Blair, Strother y Caplovitz 2015, «The Dynamic Ebbinghaus» (PMC4332331, doi 10.3389/fnhum.2015.00077): la ilusión aumenta mucho si el conjunto se mueve; su explicación es una hipótesis (incertidumbre sobre el tamaño)
+
+### 2026-12-30-trece-luces
+- Título: 13 luces quietas: ¿qué ves cuando se mueven? 💡 #shorts
+- Descripción: Quietas no dicen nada, pero en cuanto se mueven ves a una persona, aunque solo hay 13 luces. Se llama movimiento biológico y lo estudió el psicólogo Gunnar Johansson en 1973. Si cambio las luces de sitio, cada una se mueve igual que antes, pero la persona desaparece. Y boca abajo cuesta más reconocerla. / En el reto final, ¿qué deporte viste antes de que diera la luz? Dímelo en comentarios. / #ilusionoptica #retovisual #percepcion
+- Etiquetas: ilusión óptica, ilusiones ópticas, reto visual, movimiento biológico, puntos de luz, Johansson, percepción visual, engaño visual
+- Registro (ilusión · formato y aspecto): movimiento biológico (13 luces que solo parecen una persona cuando se mueven) · «¿qué ves?» con luces quietas en cuclillas que se levantan y andan + las mismas luces cambiadas de sitio (la persona desaparece) + boca abajo + reto a oscuras «¿qué hace ahora?» y se enciende el pabellón: la misma jugada de baloncesto con canasta + se apaga y enlaza con el inicio; fondo negro ciruela con bombillas doradas, pabellón turquesa con gradas moradas y parqué, marcador de mesa ABAJO con el texto; disco de sintetizador en mi menor a 112, la melodía también se baraja y se invierte · programa ojo-al-engano/codigo/2026-12-30-trece-luces.py
+- Historia de Instagram: color FFB82E, texto «¿QUÉ VES AQUÍ?», inicio 0, dur 7,4 (sin el reto final ni su respuesta)
+- Comprobado en el código: al cambiarlas de sitio, cada luz recorre exactamente lo mismo (diferencia de 0 px) y la jugada a oscuras y con luz es idéntica (0 px); 27,9 s
+- Fuentes: Hagen et al. 2021, Journal of Vision 21(5):5 (PMC8107655), que resume a Johansson 1973: con los fotogramas quietos no se reconocía, al barajar las luces se conserva el movimiento de cada una pero se pierde la figura, e invertida cuesta más; Jackson y Blake 2010, J Neurosci (PMC2819284)
