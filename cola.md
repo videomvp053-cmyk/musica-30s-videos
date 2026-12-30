@@ -16,6 +16,7 @@ Estados: pendiente → subido (privado, programado) → publicado. Quita las ent
 | 2026-12-31 13:33 | En 30 Segundos | videos/2026-12-29-hervir-everest.mp4 | pendiente | |
 | 2026-12-31 19:17 | Ojo al Engaño | ojo-al-engano/videos/2026-12-29-paraguas-pelota.mp4 | pendiente | |
 | 2026-12-31 20:33 | En 30 Segundos | videos/2026-12-29-ojos-buho.mp4 | pendiente | |
+| 2027-01-01 13:33 | En 30 Segundos | videos/2026-12-30-ene-rabito.mp4 | pendiente | |
 
 ## Intentos de subida (los dos canales)
 - 2026-12-28 01:05 · globo-postimagen · «throttled without retry»
@@ -90,6 +91,15 @@ Estados: pendiente → subido (privado, programado) → publicado. Quita las ent
 - Historia de Instagram: color E04D38, texto «¿BOLAS O TUBOS?», inicio 0, dur 5,8 (la respuesta sale a los 6 s)
 - Fuentes: Johns Hopkins / ScienceDaily, «Mystery of owl's head-turning abilities solved» (31 ene 2013; de Kok-Mercado, Gailloud y otros, Science 1 feb 2013): hasta 270°, 14 vértebras cervicales, huecos unas 10 veces el diámetro de la arteria, depósitos de sangre bajo la mandíbula; American Bird Conservancy, «Amazing facts about owl eyes» (ojos alargados, anillos escleróticos que los fijan); National Geographic, «How owls twist their heads almost 360 degrees»
 - Nota: las fuentes dan «270°» sin aclarar del todo si es hacia cada lado; el vídeo y la descripción dicen «hasta 270°», sin más
+
+### 2026-12-30-ene-rabito
+- Título: ¿De dónde sale el rabito de la Ñ? ✍️ #shorts #idiomas
+- Descripción: Es una N pequeña. Los copistas medievales abreviaban la «nn» escribiendo una n encima, para ahorrar pergamino y tinta, y con los siglos se aplanó hasta quedar en ~. No solo viene de NN: ANNUS → año, SOMNUS → sueño, VINEA → viña. El portugués escribe «vinha», el catalán «vinya» y el italiano «vigna». / ¿Cuál es tu palabra favorita con Ñ? Escríbela en comentarios, solo una. / #idiomas #etimologia #curiosidades
+- Etiquetas: letra ñ, eñe, origen de la ñ, etimología, idiomas, español, latín, curiosidades
+- Registro: idiomas/palabras · quiz A/B/C con cuenta atrás «por dentro» (Ñ gigante que cae + lupa + sello de lacre 5→1 + pluma que escribe ANNO y la segunda N sube y encoge → AÑO + metamorfosis de la virgulilla n→~ con línea del tiempo + ANNUS/SOMNUS/VINEA → AÑO/SUEÑO/VIÑA + giro: fichas que giran con VIÑA/VINHA/VINYA/VIGNA/VIGNE + CTA de una palabra + final en bucle) · programa guiones/2026-12-30-1340-ene-rabito.py
+- Aspecto: escritorio de nogal de noche con vela, pergamino grande, tinta negra, bermellón, lapislázuli y oro; zanfona (bordón re-la) y laúd en re mixolidio a 100, golpe de la Ñ, tics de lacre, campanilla en la respuesta, rasgueo de pluma y papel
+- Historia de Instagram: color D7331C, texto «¿DE DÓNDE SALE?», inicio 0, dur 6 (la respuesta sale a los 6,6 s)
+- Fuentes: La Nación, «¿Cuál es el origen de la letra ñ?» (24-05-2023: nn abreviada con n y virgulilla; Alfonso X; castellano y gallego; annus → año, somnu → sueño, vinea → viña/vinha/vinya/vigna/vigne); escritores.org, «Historia de la Ñ» (la virgulilla era una n pequeña que derivó en raya; catalán ny, portugués nh, francés gn)
 
 ### 2026-12-27-globo-postimagen y 2026-12-26-teleferico-poggendorff
 Título, descripción, etiquetas, formato y aspecto: en ojo-al-engano/registro.md, en las notas de error del 27 y del 26 dic.

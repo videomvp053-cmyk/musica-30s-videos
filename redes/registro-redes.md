@@ -15,7 +15,7 @@
 | videos/2026-12-27-pacifico-continentes.mp4 | K-M6PtZg-rY | publicado (Buffer, id 17964041007295043) | https://tiktok.com/@en30segundos___/video/7724441174588591399 |
 | videos/2026-12-25-velcro-bardana.mp4 | 6s4Q4SQPbs0 | publicado (Buffer, id 18204149407404029) | https://tiktok.com/@en30segundos___/video/7724704013626772769 |
 | videos/2026-12-26-trastes-guitarra.mp4 | -jRXzG_z2VI | publicado (Buffer, id 18105970151549023) | https://tiktok.com/@en30segundos___/video/7724812215995370791 |
-| videos/2026-12-28-hexagonos-abejas.mp4 | (pendiente, 30 dic 13:33) | pendiente: publicar el 30 dic | YA PUBLICADO a mano por Naiara el 2026-12-28 (prueba): NO repetir en TikTok |
+| videos/2026-12-28-hexagonos-abejas.mp4 | 8H3ltKwH-0Y | publicado (Buffer, id 18128747603318565) | YA PUBLICADO a mano por Naiara el 2026-12-28 (prueba): NO repetir en TikTok |
 | ojo-al-engano/videos/2026-12-22-mas-oscuro.mp4 | B6rdrnugW_8 | https://www.instagram.com/reel/DhSydUkIu7N/ | https://tiktok.com/@ojoalengano/video/7722570036694699303 |
 | ojo-al-engano/videos/2026-12-22-rueda-fantasma.mp4 | gPkZQ5bVLYg | https://www.instagram.com/reel/DhSyf14On-d/ | https://tiktok.com/@ojoalengano/video/7722571268167339297 |
 | ojo-al-engano/videos/2026-12-23-pared-torcida.mp4 | 8dFZ38HtScc | https://www.instagram.com/reel/DhTQ1sbNxic/ | https://tiktok.com/@ojoalengano/video/7722571451965902119 |
@@ -43,3 +43,4 @@
 | 2026-12-29 | en30segundos__ | velcro-bardana |
 | 2026-12-29 | en30segundos__ | trastes-guitarra |
 | 2026-12-29 | ojoalengano | teleferico-poggendorff |
+| 2026-12-30 | en30segundos__ | hexagonos-abejas |
