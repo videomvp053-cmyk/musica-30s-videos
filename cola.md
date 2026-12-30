@@ -10,7 +10,7 @@ Estados: pendiente → subido (privado, programado) → publicado. Quita las ent
 | 2026-12-29 13:33 | En 30 Segundos | videos/2026-12-25-velcro-bardana.mp4 | publicado | 6s4Q4SQPbs0 |
 | 2026-12-29 19:17 | Ojo al Engaño | ojo-al-engano/videos/2026-12-26-teleferico-poggendorff.mp4 | publicado | jWj9Z6CF9Yg |
 | 2026-12-29 20:33 | En 30 Segundos | videos/2026-12-26-trastes-guitarra.mp4 | publicado | -jRXzG_z2VI |
-| 2026-12-30 13:33 | En 30 Segundos | videos/2026-12-28-hexagonos-abejas.mp4 | subido | 8H3ltKwH-0Y |
+| 2026-12-30 13:33 | En 30 Segundos | videos/2026-12-28-hexagonos-abejas.mp4 | publicado | 8H3ltKwH-0Y |
 | 2026-12-30 19:17 | Ojo al Engaño | ojo-al-engano/videos/2026-12-28-zapatos-cebra.mp4 | subido | Rot8gFnnIFk |
 | 2026-12-30 20:33 | En 30 Segundos | videos/2026-12-28-saturno-flota.mp4 | subido | nPpF8ELE48w |
 | 2026-12-31 13:33 | En 30 Segundos | videos/2026-12-29-hervir-everest.mp4 | pendiente | |

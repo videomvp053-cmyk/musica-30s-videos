@@ -15,6 +15,7 @@
 | 2026-12-28 | 20:33 | geografía | quiz CABEN / NO CABEN (cubeta-océano a escala + relleno de continentes + giro: cabe otra Antártida) | ¿Caben todos los continentes dentro del Pacífico? | K-M6PtZg-rY |
 | 2026-12-29 | 13:33 | inventos | adivinanza con 3 pistas + respuesta | ¿Qué invento nació de una mala hierba? | 6s4Q4SQPbs0 |
 | 2026-12-29 | 20:33 | música | pregunta + mecanismo + giro (traste 12 en la mitad, recorte del 5,6 %, regla del 18) | ¿Por qué los trastes de la guitarra se van juntando? | -jRXzG_z2VI |
+| 2026-12-30 | 13:33 | animales/geometría | «¿por qué tiene esta forma?» (círculos con huecos + teselas + quiz A/B/C + barras de perímetro + miel→cera + giro histórico) | ¿Por qué las abejas hacen hexágonos y no círculos? | 8H3ltKwH-0Y |
 
 **Error 2026-12-24 20:55 (ejecución de las 20:33):** el vídeo `videos/2026-12-24-palabras-arabe.mp4` (idiomas/palabras · quiz de opción múltiple · «¿De qué idioma vienen ALMOHADA, AZÚCAR y ACEITE? 🧩 #shorts #idiomas») está renderizado, revisado y en main, pero NO se ha publicado: la acción de Zapier «YouTube Upload Video» (connection_id 027c46e5-…, canal UCw6eO2O_hbIeQRH0L0mzEyw verificado) devolvió 3 veces «429 Too Many Requests» (20:47, 20:49 y 20:54). Comprobado en la lista de subidas del canal que no se subió ninguna copia. Tampoco se ha publicado en Instagram ni TikTok. La próxima ejecución puede subir este mismo vídeo (antes, comprobar que no está ya en el canal) o hacer uno nuevo.
 
