@@ -23,6 +23,7 @@
 | ojo-al-engano/videos/2026-12-25-roscon-jastrow.mp4 | kboly0eFCfI | https://www.instagram.com/reel/DhYaoKhvKWM/ | https://tiktok.com/@ojoalengano/video/7723309920178785575 |
 | ojo-al-engano/videos/2026-12-27-globo-postimagen.mp4 | aj1daM3xpZY | https://www.instagram.com/reel/DhgIg5Ju_1l/ | https://tiktok.com/@ojoalengano/video/7724422028249287975 |
 | ojo-al-engano/videos/2026-12-26-teleferico-poggendorff.mp4 | jWj9Z6CF9Yg | https://www.instagram.com/reel/DhitRiuuSUS/ | https://tiktok.com/@ojoalengano/video/7724793337135336737 |
+| ojo-al-engano/videos/2026-12-28-zapatos-cebra.mp4 | Rot8gFnnIFk | https://www.instagram.com/reel/DhlSGFBxXKw/ | https://tiktok.com/@ojoalengano/video/7725164167870549281 |
 
 ## Historias
 | Fecha | Cuenta | Vídeo que promociona |
@@ -44,3 +45,4 @@
 | 2026-12-29 | en30segundos__ | trastes-guitarra |
 | 2026-12-29 | ojoalengano | teleferico-poggendorff |
 | 2026-12-30 | en30segundos__ | hexagonos-abejas |
+| 2026-12-30 | ojoalengano | zapatos-cebra |
