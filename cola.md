@@ -13,7 +13,7 @@ Estados: pendiente → subido (privado, programado) → publicado. Quita las ent
 | 2026-12-30 13:33 | En 30 Segundos | videos/2026-12-28-hexagonos-abejas.mp4 | publicado | 8H3ltKwH-0Y |
 | 2026-12-30 19:17 | Ojo al Engaño | ojo-al-engano/videos/2026-12-28-zapatos-cebra.mp4 | publicado | Rot8gFnnIFk |
 | 2026-12-30 20:33 | En 30 Segundos | videos/2026-12-28-saturno-flota.mp4 | publicado | nPpF8ELE48w |
-| 2026-12-31 13:33 | En 30 Segundos | videos/2026-12-29-hervir-everest.mp4 | pendiente | |
+| 2026-12-31 13:33 | En 30 Segundos | videos/2026-12-29-hervir-everest.mp4 | subido | JqtLZArgGl0 |
 | 2026-12-31 19:17 | Ojo al Engaño | ojo-al-engano/videos/2026-12-29-paraguas-pelota.mp4 | pendiente | |
 | 2026-12-31 20:33 | En 30 Segundos | videos/2026-12-29-ojos-buho.mp4 | pendiente | |
 | 2027-01-01 13:33 | En 30 Segundos | videos/2026-12-30-ene-rabito.mp4 | pendiente | |
@@ -32,6 +32,7 @@ Estados: pendiente → subido (privado, programado) → publicado. Quita las ent
 - 2026-12-30 12:39 · hexagonos-abejas (tarea de la mañana, pasada de las 12:38) · SÍ funcionó: ID 8H3ltKwH-0Y, privado · publishAt quedó puesto: 13:33 (12:33Z). Van 1 de 5 intentos hoy.
 - 2026-12-30 12:39 · zapatos-cebra (tarea de la mañana, pasada de las 12:38) · SÍ funcionó: ID Rot8gFnnIFk, privado · publishAt quedó puesto: 19:17 (18:17Z). Van 2 de 5 intentos hoy.
 - 2026-12-30 12:40 · saturno-flota (tarea de la mañana, pasada de las 12:38) · SÍ funcionó: ID nPpF8ELE48w, privado · publishAt quedó puesto: 20:33 (19:33Z). Van 3 de 5 intentos hoy. No queda nada pendiente para hoy.
+- 2026-12-31 12:39 · hervir-everest (tarea de la mañana, pasada de las 12:38) · SÍ funcionó: ID JqtLZArgGl0, privado · publishAt quedó puesto: 13:33 (12:33Z). Van 1 de 5 intentos hoy.
 
 ## Textos
 
