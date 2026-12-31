@@ -19,6 +19,7 @@ Estados: pendiente → subido (privado, programado) → publicado. Quita las ent
 | 2027-01-01 13:33 | En 30 Segundos | videos/2026-12-30-ene-rabito.mp4 | pendiente | |
 | 2027-01-01 19:17 | Ojo al Engaño | ojo-al-engano/videos/2026-12-30-trece-luces.mp4 | pendiente | |
 | 2027-01-01 20:33 | En 30 Segundos | videos/2026-12-30-palomitas-agua.mp4 | pendiente | |
+| 2027-01-02 13:33 | En 30 Segundos | videos/2026-12-31-roma-nueva-york.mp4 | pendiente | |
 
 ## Intentos de subida (los dos canales)
 - 2026-12-28 01:05 · globo-postimagen · «throttled without retry»
@@ -115,6 +116,16 @@ Estados: pendiente → subido (privado, programado) → publicado. Quita las ent
 - Historia de Instagram: color FF6A2B, texto «¿AIRE O AGUA?», inicio 0, dur 6 (la respuesta sale a los 6,3 s)
 - Fuentes: Virot y Ponomarenko 2015, «Popcorn: critical temperature, jump and sound», J. R. Soc. Interface (PMC4345489): revienta hacia 180 °C (96 % de los granos a 180 °C), presión ≈10 bar al romperse la cáscara, el almidón forma una «pierna» que lo hace saltar, el sonido se atribuye (hipótesis) al vapor liberado y no a la fractura, vídeo a 2.900 imágenes/s, densidad de 1.300 a 160 kg/m³ (≈8 veces); Billiken, «¿Por qué explotan los granos de maíz…?» (humedad ≈14 %; con poca humedad o la cáscara rota no explotan)
 - Nota: «más de 4 veces una rueda de coche» toma una rueda de turismo a ≈2,2-2,5 bar (10 / 2,5 = 4)
+
+### 2026-12-31-roma-nueva-york
+- Título: ¿Qué está más al norte: Roma o Nueva York? 🗺️ #shorts #geografia
+- Descripción: Roma. Está a unos 41,9° de latitud norte, a la altura de Chicago, y Nueva York a unos 40,7°, casi como Madrid: Roma queda unos 130 km más al norte. Y Londres (51,5°) está más al norte que la frontera entre EE. UU. y Canadá (paralelo 49), o sea, que todo EE. UU. sin contar Alaska. Si Europa tiene inviernos más suaves es por el Atlántico, que guarda calor, y los vientos del oeste, que lo llevan tierra adentro: en enero, Roma ronda los 13 °C de día y Chicago, los 0 °C. / ¿Qué habías dicho: ROMA o NUEVA YORK? Escríbelo en comentarios, solo una palabra. / #geografia #mapas #curiosidades
+- Etiquetas: latitud, geografía, Roma, Nueva York, mapas, paralelos, clima de Europa, curiosidades
+- Registro: geografía · quiz A/B con ascensores de latitud (dos cabinas que suben disparadas por un edificio cuyos pisos son grados, indicador de aguja con cuenta atrás 5→1 mientras se cruzan sin revelar) + respuesta a los 6,2 s (Roma 41,9° / Nueva York 40,7°, «unos 130 km más al norte») + vecinos a la misma altura (Chicago 41,9° y Madrid 40,4°, líneas discontinuas) + giro: la cámara sube, Londres 51,5° y Calgary 51,0° pasan la frontera EE. UU.–Canadá del paralelo 49 + ¿por qué Europa es más templada? (olas del Atlántico y flechas del viento del oeste, enero de día Roma ≈13 °C · Chicago ≈0 °C) + CTA de una palabra + cabinas que caen y enlazan con el inicio · programa guiones/2026-12-31-1340-roma-nueva-york.py
+- Aspecto: vestíbulo art déco, verde petróleo con rayos dorados, rieles y placas de latón con los grados, cabinas terracota (Roma), azul acero (Nueva York), ciruela (Londres) y verde (Calgary) con abanico déco; swing de vibráfono en si bemol a 132 (ii-V-I-vi) con contrabajo andante y escobillas, «ding» de ascensor en cada llegada, tics de relé en la cuenta atrás y zumbidos de subida y bajada · 31 s
+- Historia de Instagram: color D94D3D, texto «¿CUÁL ESTÁ MÁS ARRIBA?», inicio 0, dur 5,8 (la respuesta sale a los 6,2 s)
+- Fuentes: WorldAtlas, «How far north most of Europe actually sits compared to the US» (Roma y Chicago, ambas a ≈41,9° N; enero en Roma ≈13 °C de día, Chicago ≈0 °C; Corriente del Golfo, vientos del oeste y costa); Live Science, «Why do European cities have milder winters than those in North America, despite being at the same latitude?» (Londres ≈51,5° N y Calgary ≈51° N; calor del océano y vientos del oeste); FOX 5 NY, «Why cities on the same latitude as NYC have different weather» (Madrid en el mismo paralelo que Nueva York); frontera EE. UU.–Canadá en el paralelo 49 (Wikipedia, «49th parallel north»)
+- Nota: Nueva York ≈40,7° N y Madrid ≈40,4° N son las coordenadas habituales de sus centros; 1,2° de latitud ≈ 133 km
 
 ### 2026-12-27-globo-postimagen y 2026-12-26-teleferico-poggendorff
 Título, descripción, etiquetas, formato y aspecto: en ojo-al-engano/registro.md, en las notas de error del 27 y del 26 dic.
