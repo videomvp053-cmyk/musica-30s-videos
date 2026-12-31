@@ -20,6 +20,7 @@ Estados: pendiente → subido (privado, programado) → publicado. Quita las ent
 | 2027-01-01 19:17 | Ojo al Engaño | ojo-al-engano/videos/2026-12-30-trece-luces.mp4 | pendiente | |
 | 2027-01-01 20:33 | En 30 Segundos | videos/2026-12-30-palomitas-agua.mp4 | pendiente | |
 | 2027-01-02 13:33 | En 30 Segundos | videos/2026-12-31-roma-nueva-york.mp4 | pendiente | |
+| 2027-01-02 19:17 | Ojo al Engaño | ojo-al-engano/videos/2026-12-31-conejo-punto-ciego.mp4 | pendiente | |
 
 ## Intentos de subida (los dos canales)
 - 2026-12-28 01:05 · globo-postimagen · «throttled without retry»
@@ -155,3 +156,12 @@ Título, descripción, etiquetas, formato y aspecto: en ojo-al-engano/registro.m
 - Historia de Instagram: color FFB82E, texto «¿QUÉ VES AQUÍ?», inicio 0, dur 7,4 (sin el reto final ni su respuesta)
 - Comprobado en el código: al cambiarlas de sitio, cada luz recorre exactamente lo mismo (diferencia de 0 px) y la jugada a oscuras y con luz es idéntica (0 px); 27,9 s
 - Fuentes: Hagen et al. 2021, Journal of Vision 21(5):5 (PMC8107655), que resume a Johansson 1973: con los fotogramas quietos no se reconocía, al barajar las luces se conserva el movimiento de cada una pero se pierde la figura, e invertida cuesta más; Jackson y Blake 2010, J Neurosci (PMC2819284)
+
+### 2026-12-31-conejo-punto-ciego
+- Título: Haz desaparecer a este conejo sin tocar la pantalla 🐰 #shorts
+- Descripción: Tapa el ojo izquierdo, acerca el móvil a un palmo y mira solo la estrella: en algún momento, el conejo se va. No es un truco del vídeo: por donde sale el nervio óptico no hay sensores de luz. Es el punto ciego, y cada ojo tiene uno. No lo notas porque un ojo cubre el hueco del otro y porque tu cerebro lo rellena con lo que hay alrededor; por eso la varita rota puede parecer entera. / ¿Te ha salido? Escribe SÍ o NO en comentarios. / Truco: si no se va, acerca o aleja un poco el móvil sin dejar de mirar la estrella. / #ilusionoptica #retovisual #puntociego
+- Etiquetas: ilusión óptica, ilusiones ópticas, reto visual, punto ciego, punto ciego del ojo, percepción visual, cerebro, engaño visual
+- Registro (ilusión · formato y aspecto): punto ciego (un conejo que desaparece y una varita rota que parece entera) · experimento guiado con un ojo tapado: gancho + lienzo con las instrucciones (ojo izquierdo, un palmo) + el conejo cruza despacio y vuelve + telón y lienzo con el ojo por dentro (el rayo cae donde sale el nervio, recuadro «lo que ves») + varita partida que cruza + «abre los dos ojos, estaba todo ahí»; teatro con telón granate, cenefa dorada, fondo lavanda, candilejas y público en silueta; habanera de acordeón en la menor a 96 con contrabajo, castañuelas, redoble de caja y arpa; final que enlaza con el inicio · programa ojo-al-engano/codigo/2026-12-31-conejo-punto-ciego.py
+- Historia de Instagram: color FFC945, texto «¿LO HACES DESAPARECER?», inicio 0, dur 6 (gancho e instrucciones, sin la explicación)
+- Comprobado: el conejo está dibujado en todos los fotogramas de las dos pasadas y el hueco de la varita es siempre fondo liso (130 px). Con las medidas del punto ciego (≈16° hacia fuera, 2° hacia abajo, 6° x 7°), en móviles de 62-70 mm de ancho de imagen a 10-20 cm, el conejo queda tapado entero entre 0,5 y 2 s en la primera pasada; a unos 15 cm, 1,5-1,8 s. Es un cálculo: no se ha probado con una persona. 32,5 s
+- Fuentes: artículo de PMC8568268 (punto ciego a ≈16° temporales y 2° por debajo, ≈6° x 7°, sin fotorreceptores); Hanover College, isle.hanover.edu/Ch03Eye/Ch03BlindSpot.html (salida del nervio óptico, un ojo compensa al otro, relleno: Ramachandran 1992); arXiv 1607.02865 (dos barras alineadas a ambos lados del punto ciego se suelen ver como una continua)
