@@ -15,7 +15,7 @@ Estados: pendiente → subido (privado, programado) → publicado. Quita las ent
 | 2026-12-30 20:33 | En 30 Segundos | videos/2026-12-28-saturno-flota.mp4 | publicado | nPpF8ELE48w |
 | 2026-12-31 13:33 | En 30 Segundos | videos/2026-12-29-hervir-everest.mp4 | subido | JqtLZArgGl0 |
 | 2026-12-31 19:17 | Ojo al Engaño | ojo-al-engano/videos/2026-12-29-paraguas-pelota.mp4 | subido | 5_voq-ghQHA |
-| 2026-12-31 20:33 | En 30 Segundos | videos/2026-12-29-ojos-buho.mp4 | pendiente | |
+| 2026-12-31 20:33 | En 30 Segundos | videos/2026-12-29-ojos-buho.mp4 | subido | V7h5kJEHY5Q |
 | 2027-01-01 13:33 | En 30 Segundos | videos/2026-12-30-ene-rabito.mp4 | pendiente | |
 | 2027-01-01 19:17 | Ojo al Engaño | ojo-al-engano/videos/2026-12-30-trece-luces.mp4 | pendiente | |
 | 2027-01-01 20:33 | En 30 Segundos | videos/2026-12-30-palomitas-agua.mp4 | pendiente | |
@@ -34,6 +34,7 @@ Estados: pendiente → subido (privado, programado) → publicado. Quita las ent
 - 2026-12-30 12:40 · saturno-flota (tarea de la mañana, pasada de las 12:38) · SÍ funcionó: ID nPpF8ELE48w, privado · publishAt quedó puesto: 20:33 (19:33Z). Van 3 de 5 intentos hoy. No queda nada pendiente para hoy.
 - 2026-12-31 12:39 · hervir-everest (tarea de la mañana, pasada de las 12:38) · SÍ funcionó: ID JqtLZArgGl0, privado · publishAt quedó puesto: 13:33 (12:33Z). Van 1 de 5 intentos hoy.
 - 2026-12-31 12:39 · paraguas-pelota (tarea de la mañana, pasada de las 12:38) · SÍ funcionó: ID 5_voq-ghQHA, privado · publishAt quedó puesto: 19:17 (18:17Z). Van 2 de 5 intentos hoy.
+- 2026-12-31 12:40 · ojos-buho (tarea de la mañana, pasada de las 12:38) · SÍ funcionó: ID V7h5kJEHY5Q, privado · publishAt quedó puesto: 20:33 (19:33Z). Van 3 de 5 intentos hoy. No queda nada pendiente para hoy.
 
 ## Textos
 
