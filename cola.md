@@ -21,6 +21,7 @@ Estados: pendiente → subido (privado, programado) → publicado. Quita las ent
 | 2027-01-01 20:33 | En 30 Segundos | videos/2026-12-30-palomitas-agua.mp4 | pendiente | |
 | 2027-01-02 13:33 | En 30 Segundos | videos/2026-12-31-roma-nueva-york.mp4 | pendiente | |
 | 2027-01-02 19:17 | Ojo al Engaño | ojo-al-engano/videos/2026-12-31-conejo-punto-ciego.mp4 | pendiente | |
+| 2027-01-02 20:33 | En 30 Segundos | videos/2026-12-31-tecla-mi-fa.mp4 | pendiente | |
 
 ## Intentos de subida (los dos canales)
 - 2026-12-28 01:05 · globo-postimagen · «throttled without retry»
@@ -127,6 +128,16 @@ Estados: pendiente → subido (privado, programado) → publicado. Quita las ent
 - Historia de Instagram: color D94D3D, texto «¿CUÁL ESTÁ MÁS ARRIBA?», inicio 0, dur 5,8 (la respuesta sale a los 6,2 s)
 - Fuentes: WorldAtlas, «How far north most of Europe actually sits compared to the US» (Roma y Chicago, ambas a ≈41,9° N; enero en Roma ≈13 °C de día, Chicago ≈0 °C; Corriente del Golfo, vientos del oeste y costa); Live Science, «Why do European cities have milder winters than those in North America, despite being at the same latitude?» (Londres ≈51,5° N y Calgary ≈51° N; calor del océano y vientos del oeste); FOX 5 NY, «Why cities on the same latitude as NYC have different weather» (Madrid en el mismo paralelo que Nueva York); frontera EE. UU.–Canadá en el paralelo 49 (Wikipedia, «49th parallel north»)
 - Nota: Nueva York ≈40,7° N y Madrid ≈40,4° N son las coordenadas habituales de sus centros; 1,2° de latitud ≈ 133 km
+
+### 2026-12-31-tecla-mi-fa
+- Título: ¿Por qué no hay tecla negra entre MI y FA? 🎹 #shorts #musica
+- Descripción: Porque entre MI y FA no hay ninguna nota: solo hay medio tono (un semitono). De DO a DO hay 12 notas, cada una a medio tono de la siguiente; donde hay un tono entero (DO-RE) cabe una tecla negra, y donde solo hay un semitono (MI-FA y SI-DO), no. Por eso las blancas forman la escala de DO (tono, tono, semitono, tono, tono, tono, semitono): 7 blancas + 5 negras = 12. Y si tocas solo las negras, sale una escala pentatónica. Bonus: en tiempos de Mozart muchos teclados tenían los colores al revés. / ¿Qué habías dicho: CABE o NOTA? Escríbelo en comentarios, solo una palabra. / #musica #piano #curiosidades
+- Etiquetas: piano, teclas negras, teclado, teoría musical, semitono, escala pentatónica, música, curiosidades
+- Registro: música · quiz A/B «por dentro» con piano roll (teclado que sube de golpe y barras de luz que caen y suenan + recuadro «?» en el hueco MI-FA + cuenta atrás 5→1) + respuesta a los 6,3 s («entre MI y FA no hay nota») + escalera cromática de 12 pasos (TONO = 2 pasos, SEMITONO = 1 paso) + escala de DO con fichas T T S T T T S y «7 blancas + 5 negras = 12», SI-DO igual + giro: solo las negras = pentatónica (melodía en las negras) + segundo giro: las teclas giran y quedan al revés, como en tiempos de Mozart, con timbre de clave + CTA de una palabra + el teclado cae (bucle) · programa guiones/2026-12-31-2040-tecla-mi-fa.py
+- Aspecto: grafito oscuro con carriles de piano roll, barras lima (blancas), rosa (negras) y cian (clave), teclado de una octava en mueble de madera; piano sintetizado que toca lo que cae (melodía en do, cromática, escala de do, pentatónica en las negras) y clave en la parte al revés, con golpe de aterrizaje, tics de cuenta atrás y campanilla en la respuesta · 32 s
+- Historia de Instagram: color C7F533, texto «¿POR QUÉ FALTA?», inicio 0, dur 6 (la respuesta sale a los 6,3 s)
+- Fuentes: The Open University, OpenLearn, «An introduction to music theory», 5.2 (entre MI y FA y entre SI y DO no hay tecla negra: es un semitono; dos semitonos = un tono); Ableton, «Learning Music: pentatonic» (la escala pentatónica se puede formar solo con las teclas negras); Yamaha, «Piano trivia: the white keys and black keys were reversed on pianos in Mozart's day» (también en órganos y claves de la época; el motivo no está claro)
+- Nota: la escala T T S T T T S es la escala mayor (teoría musical estándar); «muchos teclados» en vez de «todos», porque no todos los de la época eran así
 
 ### 2026-12-27-globo-postimagen y 2026-12-26-teleferico-poggendorff
 Título, descripción, etiquetas, formato y aspecto: en ojo-al-engano/registro.md, en las notas de error del 27 y del 26 dic.
