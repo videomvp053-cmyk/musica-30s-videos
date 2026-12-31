@@ -15,7 +15,7 @@ Estados: pendiente → subido (privado, programado) → publicado. Quita las ent
 | 2026-12-30 20:33 | En 30 Segundos | videos/2026-12-28-saturno-flota.mp4 | publicado | nPpF8ELE48w |
 | 2026-12-31 13:33 | En 30 Segundos | videos/2026-12-29-hervir-everest.mp4 | publicado | JqtLZArgGl0 |
 | 2026-12-31 19:17 | Ojo al Engaño | ojo-al-engano/videos/2026-12-29-paraguas-pelota.mp4 | publicado | 5_voq-ghQHA |
-| 2026-12-31 20:33 | En 30 Segundos | videos/2026-12-29-ojos-buho.mp4 | subido | V7h5kJEHY5Q |
+| 2026-12-31 20:33 | En 30 Segundos | videos/2026-12-29-ojos-buho.mp4 | publicado | V7h5kJEHY5Q |
 | 2027-01-01 13:33 | En 30 Segundos | videos/2026-12-30-ene-rabito.mp4 | pendiente | |
 | 2027-01-01 19:17 | Ojo al Engaño | ojo-al-engano/videos/2026-12-30-trece-luces.mp4 | pendiente | |
 | 2027-01-01 20:33 | En 30 Segundos | videos/2026-12-30-palomitas-agua.mp4 | pendiente | |
