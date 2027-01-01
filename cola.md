@@ -23,6 +23,7 @@ Estados: pendiente → subido (privado, programado) → publicado. Quita las ent
 | 2027-01-02 19:17 | Ojo al Engaño | ojo-al-engano/videos/2026-12-31-conejo-punto-ciego.mp4 | pendiente | |
 | 2027-01-02 20:33 | En 30 Segundos | videos/2026-12-31-tecla-mi-fa.mp4 | pendiente | |
 | 2027-01-03 13:33 | En 30 Segundos | videos/2027-01-01-tapa-alcantarilla.mp4 | pendiente | |
+| 2027-01-03 19:17 | Ojo al Engaño | ojo-al-engano/videos/2027-01-01-rana-cascada.mp4 | pendiente | |
 
 ## Intentos de subida (los dos canales)
 - 2026-12-28 01:05 · globo-postimagen · «throttled without retry»
@@ -190,3 +191,12 @@ Título, descripción, etiquetas, formato y aspecto: en ojo-al-engano/registro.m
 - Historia de Instagram: color FFC945, texto «¿LO HACES DESAPARECER?», inicio 0, dur 6 (gancho e instrucciones, sin la explicación)
 - Comprobado: el conejo está dibujado en todos los fotogramas de las dos pasadas y el hueco de la varita es siempre fondo liso (130 px). Con las medidas del punto ciego (≈16° hacia fuera, 2° hacia abajo, 6° x 7°), en móviles de 62-70 mm de ancho de imagen a 10-20 cm, el conejo queda tapado entero entre 0,5 y 2 s en la primera pasada; a unos 15 cm, 1,5-1,8 s. Es un cálculo: no se ha probado con una persona. 32,5 s
 - Fuentes: artículo de PMC8568268 (punto ciego a ≈16° temporales y 2° por debajo, ≈6° x 7°, sin fotorreceptores); Hanover College, isle.hanover.edu/Ch03Eye/Ch03BlindSpot.html (salida del nervio óptico, un ojo compensa al otro, relleno: Ramachandran 1992); arXiv 1607.02865 (dos barras alineadas a ambos lados del punto ciego se suelen ver como una continua)
+
+### 2027-01-01-rana-cascada
+- Título: Mira a la rana 15 segundos y la roca subirá sola 🐸 #shorts
+- Descripción: Mira fijo la barriga de la rana mientras cae el agua. Cuando la cascada se seca, la roca y los caracoles parecen subir, pero ese trozo del vídeo es un dibujo quieto. Se llama efecto cascada y Robert Addams lo describió en 1834 después de mirar una cascada en Escocia. La explicación más aceptada: las neuronas que detectan lo que baja se cansan, y las que detectan lo que sube ganan por un momento. / ¿Cuántos segundos te ha durado? Ponlo en comentarios. / Truco: si no te sale, acerca un poco el móvil y repite sin apartar la vista. Cambia de una persona a otra. / #ilusionoptica #retovisual #efectocascada
+- Etiquetas: ilusión óptica, ilusiones ópticas, reto visual, efecto cascada, posefecto de movimiento, percepción visual, cerebro, engaño visual
+- Registro (ilusión · formato y aspecto): efecto cascada o posefecto de movimiento (tras mirar agua que cae, una roca quieta parece subir) · experimento guiado: mirar 15 s la barriga de una rana, que lleva la cuenta atrás + el agua se seca y aparece una roca con caracoles, totalmente quieta + regla junto a un caracol + tarjeta con dos depósitos (BAJAR se vacía, SUBIR gana) + vuelve el agua y enlaza con el inicio; cañón terracota al atardecer, cascada turquesa, poza azul oscuro, texto arriba alineado a la izquierda y sin cartel; kalimba, flauta de pan y cajón en 6/8 a 80 en re, con un tono que baja sin fin mientras cae el agua y sube cuando se seca; pregunta final: cuántos segundos te ha durado · programa ojo-al-engano/codigo/2027-01-01-rana-cascada.py
+- Historia de Instagram: color F24521, texto «¿AGUANTAS 15 s?», inicio 0, dur 8 (el agua se seca en el 16,5; antes no se ve la respuesta)
+- Comprobado: de 17,1 a 22,5 s todos los fotogramas son idénticos (0 px de diferencia al dibujar) y el caracol no cambia al llegar la regla; en el mp4 el agua baja 9 px por fotograma (270 px/s). El agua ocupa el 35 % de la pantalla, con poco contraste y sin destellos. El efecto en sí no se ha probado con una persona. 34,5 s
+- Fuentes: Mather, Pavan, Campana y Casco 2008, «The motion aftereffect reloaded» (PMC3087115): lo quieto parece moverse al revés, por adaptación de neuronas en varias zonas visuales; en.wikipedia.org/wiki/Motion_aftereffect (Addams 1834, cascada de Foyers, Escocia); Hershenson 1989 (doi 10.3758/bf03210704): dura más cuanto más rato se mira
