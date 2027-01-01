@@ -137,7 +137,7 @@ def cuadro(t):
         c.close_path(); c.clip(); cauce(); c.clip(); c.set_source_surface(AGUA,GX,GY-TIL+(VEL*t)%TIL); c.paint(); c.restore(); espuma(t,al)
     num=15 if t<1.5 else (max(1,15-int(t-1.5)) if t<PARA else None)
     if t>=VUELVE+.3: num=15
-    rana(num); c.set_source_surface(DEL); c.paint(); regla(t); porque(t); textos(t)
+    rana(num); c.set_source_surface(DEL); c.paint(); regla(t); textos(t); porque(t)
 if sys.argv[1]=="--foto": cuadro(float(sys.argv[2])); sf.write_to_png(sys.argv[3]); sys.exit()
 def pix(t): cuadro(t); sf.flush(); return np.frombuffer(bytes(sf.get_data()),np.uint8).reshape(H,W,4)[...,:3].astype(float)
 if sys.argv[1]=="--prueba":
