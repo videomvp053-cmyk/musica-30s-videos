@@ -29,7 +29,7 @@
 | ojo-al-engano/videos/2026-12-26-teleferico-poggendorff.mp4 | jWj9Z6CF9Yg | https://www.instagram.com/reel/DhitRiuuSUS/ | https://tiktok.com/@ojoalengano/video/7724793337135336737 |
 | ojo-al-engano/videos/2026-12-28-zapatos-cebra.mp4 | Rot8gFnnIFk | https://www.instagram.com/reel/DhlSGFBxXKw/ | https://tiktok.com/@ojoalengano/video/7725164167870549281 |
 | ojo-al-engano/videos/2026-12-29-paraguas-pelota.mp4 | 5_voq-ghQHA | https://www.instagram.com/reel/Dhn2-nTyZJ5/ | https://tiktok.com/@ojoalengano/video/7725535406027967783 |
-| ojo-al-engano/videos/2026-12-30-trece-luces.mp4 | qEj4PwJm28w | https://www.instagram.com/reel/DhqbqRahK7B/ | enviado a Buffer 19:20 (id 6b37ee71f72156a7010454b3), sin confirmar |
+| ojo-al-engano/videos/2026-12-30-trece-luces.mp4 | qEj4PwJm28w | https://www.instagram.com/reel/DhqbqRahK7B/ | https://tiktok.com/@ojoalengano/video/7725909730123615521 |
 
 ## Historias
 | Fecha | Cuenta | Vídeo que promociona |

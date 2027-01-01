@@ -33,6 +33,7 @@ NO uses la acción publish_video: Instagram tarda unos 2-6 minutos en procesar y
 Acción con execute_zapier_write_action: selected_api `BufferCLIAPI`, action `update`, tool_name `buffer_add_to_queue`, connection_id de la tabla. params: organizationId `6b2bd569b83a6dc94bcc86b6`, channelId de la tabla, method `share_now`, dynamic_properties con `video` (enlace raw), `text`, `ig_post_type` `reels`, `ig_share_to_feed` true y `scheduling_type` `direct`. Para TikTok (comprobado el 2026-12-23), dynamic_properties solo lleva `attachment` `video`, `video`, `text` y `scheduling_type` `direct`; el enlace sale en `service_link` de la acción `sent`.
 - UNA sola llamada por publicación. Que la respuesta diga «sent» no significa que haya salido.
 - Comprueba a los 3-5 minutos con execute_zapier_read_action, action `sent` (organizationId y channelId): el elemento debe tener `sent_at` y `service_update_id`. Si no, mira la acción `queue` antes de repetir nada.
+- El 2027-01-01 TikTok tardó 21 minutos en salir (lo normal son 3). Si sigue en `queue` sin error, NO lo reenvíes: vuelve a mirar más tarde.
 
 ## Historia de Instagram (obligatoria con cada vídeo nuevo)
 Naiara pidió (23 dic 2026) una historia que promocione cada vídeo, en la cuenta de su canal.
