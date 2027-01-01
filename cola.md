@@ -22,6 +22,7 @@ Estados: pendiente → subido (privado, programado) → publicado. Quita las ent
 | 2027-01-02 13:33 | En 30 Segundos | videos/2026-12-31-roma-nueva-york.mp4 | pendiente | |
 | 2027-01-02 19:17 | Ojo al Engaño | ojo-al-engano/videos/2026-12-31-conejo-punto-ciego.mp4 | pendiente | |
 | 2027-01-02 20:33 | En 30 Segundos | videos/2026-12-31-tecla-mi-fa.mp4 | pendiente | |
+| 2027-01-03 13:33 | En 30 Segundos | videos/2027-01-01-tapa-alcantarilla.mp4 | pendiente | |
 
 ## Intentos de subida (los dos canales)
 - 2026-12-28 01:05 · globo-postimagen · «throttled without retry»
@@ -141,6 +142,16 @@ Estados: pendiente → subido (privado, programado) → publicado. Quita las ent
 - Historia de Instagram: color C7F533, texto «¿POR QUÉ FALTA?», inicio 0, dur 6 (la respuesta sale a los 6,3 s)
 - Fuentes: The Open University, OpenLearn, «An introduction to music theory», 5.2 (entre MI y FA y entre SI y DO no hay tecla negra: es un semitono; dos semitonos = un tono); Ableton, «Learning Music: pentatonic» (la escala pentatónica se puede formar solo con las teclas negras); Yamaha, «Piano trivia: the white keys and black keys were reversed on pianos in Mozart's day» (también en órganos y claves de la época; el motivo no está claro)
 - Nota: la escala T T S T T T S es la escala mayor (teoría musical estándar); «muchos teclados» en vez de «todos», porque no todos los de la época eran así
+
+### 2027-01-01-tapa-alcantarilla
+- Título: ¿Puede una tapa cuadrada caerse por su agujero? 🕳️ #shorts #ingenieria
+- Descripción: Sí. Si la pones de canto y la giras hacia la diagonal, entra: la diagonal de un cuadrado mide un 41 % más que su lado (1,41 veces). Una tapa redonda, en cambio, mide lo mismo en todas direcciones, así que nunca cabe por su hueco, y eso importa, porque las de hierro fundido pesan de 45 a 135 kg. Además se pueden hacer rodar, encajan giradas como sea y gastan menos hierro. Y el círculo no es la única forma: el triángulo de Reuleaux también tiene el mismo ancho al girar (hay monedas y lápices así). / ¿Qué habías dicho: SÍ o NO? Escríbelo en comentarios, solo una palabra. / #ingenieria #geometria #curiosidades
+- Etiquetas: tapas de alcantarilla, por qué son redondas, geometría, ingeniería, triángulo de Reuleaux, anchura constante, inventos, curiosidades
+- Registro: inventos/geometría · quiz SÍ/NO con cuenta atrás en un cono (la tapa cuadrada cae desde la cámara con golpe metálico, la levantan y tantea el hueco girando) + respuesta a los 6,2 s: se pone de canto, se alinea con la diagonal y cae con eco + diagonal discontinua «LADO = 1 / DIAGONAL = 1,41» con la tapa de canto bailando en la diagonal y huecos libres marcados + la redonda: barra de canto que gira 360° y choca siempre con chispas, «¡NUNCA CABE!», tapa que aterriza, 45-135 kg + «Y además…» (rueda de perfil, encaja girada, menos hierro: círculo dentro del cuadrado) + giro: triángulo de Reuleaux girando entre las placas de un calibre, «mismo ancho al girar», monedas y lápices + CTA de una palabra + la tapa cuadrada vuelve a caer (bucle) · programa guiones/2027-01-01-1340-tapa-alcantarilla.py
+- Aspecto: calle vista desde arriba, asfalto granulado con grietas y línea amarilla discontinua, marco de acero, tapas de hierro fundido (rombos en relieve / anillos y radios, manchas de óxido), amarillo de obra, franja de peligro amarilla y negra, cono naranja para la cuenta atrás, carteles rectangulares; marimba con bajo triangular, bombo y aro en la menor a 108 (Am-F-G-E), golpes metálicos inarmónicos al aterrizar, tacos de madera en la cuenta atrás, pausa sin batería antes de la respuesta, campanilla, silbido de caída y eco · 31 s
+- Historia de Instagram: color FFC629, texto «¿SE CAE O NO?», inicio 0, dur 5,8 (la respuesta sale a los 6,2 s)
+- Fuentes: Wikipedia, «Manhole cover» (una tapa redonda no puede caer por su abertura circular; una cuadrada podría si se mete en diagonal; se pueden hacer rodar; no hay que girarlas para encajarlas; menos material que una cuadrada del mismo ancho; las de hierro fundido pesan de 100 a 300 libras, 45-135 kg; triángulos de Reuleaux u otras curvas de anchura constante también servirían); Wikipedia, «Reuleaux triangle» (respuesta a «¿qué otra forma puede tener una tapa para no caer por el hueco?»; anchura constante; monedas, p. ej. una conmemorativa de Bermudas, y lápices con esa forma)
+- Nota: la diagonal = lado × √2 ≈ 1,414 (geometría); la tapa apoya en un reborde, así que es algo mayor que el hueco: en el dibujo, hueco 340 px, tapa 360 px, diagonal del hueco 481 px. «Casi todas son redondas» se ha evitado porque en el Reino Unido abundan las cuadradas y rectangulares
 
 ### 2026-12-27-globo-postimagen y 2026-12-26-teleferico-poggendorff
 Título, descripción, etiquetas, formato y aspecto: en ojo-al-engano/registro.md, en las notas de error del 27 y del 26 dic.
