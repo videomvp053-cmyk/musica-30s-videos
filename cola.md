@@ -20,7 +20,7 @@ Estados: pendiente → subido (privado, programado) → publicado. Quita las ent
 | 2027-01-01 19:17 | Ojo al Engaño | ojo-al-engano/videos/2026-12-30-trece-luces.mp4 | publicado | qEj4PwJm28w |
 | 2027-01-01 20:33 | En 30 Segundos | videos/2026-12-30-palomitas-agua.mp4 | publicado | JyLM69_YWRQ |
 | 2027-01-02 13:33 | En 30 Segundos | videos/2026-12-31-roma-nueva-york.mp4 | subido | ubo1p3HrE-0 |
-| 2027-01-02 19:17 | Ojo al Engaño | ojo-al-engano/videos/2026-12-31-conejo-punto-ciego.mp4 | pendiente | |
+| 2027-01-02 19:17 | Ojo al Engaño | ojo-al-engano/videos/2026-12-31-conejo-punto-ciego.mp4 | subido | yV-tR3hDXhI |
 | 2027-01-02 20:33 | En 30 Segundos | videos/2026-12-31-tecla-mi-fa.mp4 | pendiente | |
 | 2027-01-03 13:33 | En 30 Segundos | videos/2027-01-01-tapa-alcantarilla.mp4 | pendiente | |
 | 2027-01-03 19:17 | Ojo al Engaño | ojo-al-engano/videos/2027-01-01-rana-cascada.mp4 | pendiente | |
@@ -45,6 +45,7 @@ Estados: pendiente → subido (privado, programado) → publicado. Quita las ent
 - 2027-01-01 12:39 · trece-luces (tarea de la mañana, pasada de las 12:38) · SÍ funcionó: ID qEj4PwJm28w, privado · publishAt quedó puesto: 19:17 (18:17Z). Van 2 de 5 intentos hoy.
 - 2027-01-01 12:39 · palomitas-agua (tarea de la mañana, pasada de las 12:38) · SÍ funcionó: ID JyLM69_YWRQ, privado · publishAt quedó puesto: 20:33 (19:33Z). Van 3 de 5 intentos hoy. No queda nada pendiente para hoy.
 - 2027-01-02 12:39 · roma-nueva-york (tarea de la mañana, pasada de las 12:38) · SÍ funcionó: ID ubo1p3HrE-0, privado · publishAt quedó puesto: 13:33 (12:33Z). Van 1 de 5 intentos hoy.
+- 2027-01-02 12:39 · conejo-punto-ciego (tarea de la mañana, pasada de las 12:38) · SÍ funcionó: ID yV-tR3hDXhI, privado · publishAt quedó puesto: 19:17 (18:17Z). Van 2 de 5 intentos hoy.
 
 ## Textos
 
