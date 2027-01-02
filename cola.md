@@ -19,7 +19,7 @@ Estados: pendiente → subido (privado, programado) → publicado. Quita las ent
 | 2027-01-01 13:33 | En 30 Segundos | videos/2026-12-30-ene-rabito.mp4 | publicado | uKt2-B5LLIc |
 | 2027-01-01 19:17 | Ojo al Engaño | ojo-al-engano/videos/2026-12-30-trece-luces.mp4 | publicado | qEj4PwJm28w |
 | 2027-01-01 20:33 | En 30 Segundos | videos/2026-12-30-palomitas-agua.mp4 | publicado | JyLM69_YWRQ |
-| 2027-01-02 13:33 | En 30 Segundos | videos/2026-12-31-roma-nueva-york.mp4 | subido | ubo1p3HrE-0 |
+| 2027-01-02 13:33 | En 30 Segundos | videos/2026-12-31-roma-nueva-york.mp4 | publicado | ubo1p3HrE-0 |
 | 2027-01-02 19:17 | Ojo al Engaño | ojo-al-engano/videos/2026-12-31-conejo-punto-ciego.mp4 | subido | yV-tR3hDXhI |
 | 2027-01-02 20:33 | En 30 Segundos | videos/2026-12-31-tecla-mi-fa.mp4 | subido | Wle2_ZW43yQ |
 | 2027-01-03 13:33 | En 30 Segundos | videos/2027-01-01-tapa-alcantarilla.mp4 | pendiente | |
